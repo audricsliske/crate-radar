@@ -1,7 +1,67 @@
 {
-  "last_updated": "Nov 29, 03:48 AM PHT",
-  "total_tracks": 265,
+  "last_updated": "Nov 29, 02:47 PM PHT",
+  "total_tracks": 269,
   "tracks": [
+    {
+      "id": "debrookfiveminutes_1795934859",
+      "title": "deBrook - Five Minutes",
+      "url": "https://audius.co/deBrook/five-minutes",
+      "platform": "Audius",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Nov 29, 02:47 PM PHT",
+      "found_iso": "2026-11-29T14:47:39.550659+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/0MV3AG2/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "chatmbaileyznew_1795934859",
+      "title": "mBaileyz - NEW CHAT",
+      "url": "https://audius.co/mBaileyz/new-chat-1",
+      "platform": "Audius",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Nov 29, 02:47 PM PHT",
+      "found_iso": "2026-11-29T14:47:39.550659+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/bKOA9rP/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "adwardjelchoeneinnolilol_1795934859",
+      "title": "DJ ELCHO - Wanu Ene_OLJ ft Lil Inno Adwar",
+      "url": "https://hearthis.at/djelchoug/wanu-ene-by-olj-ft-lil-inno-adwar",
+      "platform": "Hearthis",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Nov 29, 02:47 PM PHT",
+      "found_iso": "2026-11-29T14:47:39.550659+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/djelchoug/wanu-ene-by-olj-ft-lil-inno-adwar/listen/?s=JIK",
+      "preview_checked": true
+    },
+    {
+      "id": "adwarblessbydjelchoinnol_1795934859",
+      "title": "DJ ELCHO - Otangalu By Lil Inno Adwar ft Mc Bless",
+      "url": "https://hearthis.at/djelchoug/otangalu-by-lil-inno-and-mc-bless-fnl",
+      "platform": "Hearthis",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Nov 29, 02:47 PM PHT",
+      "found_iso": "2026-11-29T14:47:39.550659+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/djelchoug/otangalu-by-lil-inno-and-mc-bless-fnl/listen/?s=OJs",
+      "preview_checked": true
+    },
     {
       "id": "1dnnymashuppackprivatevo_1795895298",
       "title": "PRIVATE WEAPONS — DNNY MASHUP PACK VOL. 1",
@@ -14,7 +74,8 @@
       "found_at": "Nov 29, 03:48 AM PHT",
       "found_iso": "2026-11-29T03:48:18.784591+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/reptodani123/private-weapons-dnny-mashup"
+      "preview_url": "https://soundcloud.com/reptodani123/private-weapons-dnny-mashup",
+      "preview_checked": true
     },
     {
       "id": "flipganjanightnotixxwhit_1795895298",
@@ -28,7 +89,8 @@
       "found_at": "Nov 29, 03:48 AM PHT",
       "found_iso": "2026-11-29T03:48:18.784591+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/notixx/ganja-white-night-wonky-notixx"
+      "preview_url": "https://soundcloud.com/notixx/ganja-white-night-wonky-notixx",
+      "preview_checked": true
     },
     {
       "id": "champagnedondubflipjamal_1795895298",
@@ -42,7 +104,8 @@
       "found_at": "Nov 29, 03:48 AM PHT",
       "found_iso": "2026-11-29T03:48:18.784591+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/donjamalmusic/champagne-dub-step"
+      "preview_url": "https://soundcloud.com/donjamalmusic/champagne-dub-step",
+      "preview_checked": true
     },
     {
       "id": "cristaleisoxoremixsfamsk_1795895298",
@@ -56,7 +119,8 @@
       "found_at": "Nov 29, 03:48 AM PHT",
       "found_iso": "2026-11-29T03:48:18.784591+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/sfamofficial/skrillex-x-isoxo-x-cristale-1"
+      "preview_url": "https://soundcloud.com/sfamofficial/skrillex-x-isoxo-x-cristale-1",
+      "preview_checked": true
     },
     {
       "id": "delaflipjxstzenloveme_1795895298",
@@ -70,7 +134,8 @@
       "found_at": "Nov 29, 03:48 AM PHT",
       "found_iso": "2026-11-29T03:48:18.784591+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/jxstzen/love-me-jxstzen-dela-flip"
+      "preview_url": "https://soundcloud.com/jxstzen/love-me-jxstzen-dela-flip",
+      "preview_checked": true
     },
     {
       "id": "afroflowerhousehurricane_1795895298",
@@ -84,7 +149,8 @@
       "found_at": "Nov 29, 03:48 AM PHT",
       "found_iso": "2026-11-29T03:48:18.784591+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/theplayxo/justice-tame-impala-sza-flower"
+      "preview_url": "https://soundcloud.com/theplayxo/justice-tame-impala-sza-flower",
+      "preview_checked": true
     },
     {
       "id": "alejandrobadblaxtorkbunn_1795895298",
