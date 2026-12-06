@@ -1,7 +1,52 @@
 {
-  "last_updated": "Dec 06, 04:11 AM PHT",
-  "total_tracks": 412,
+  "last_updated": "Dec 06, 02:52 PM PHT",
+  "total_tracks": 415,
   "tracks": [
+    {
+      "id": "demonfoxlrdhavemercymusi_1796539950",
+      "title": "LØRDHAVEMERCY MUSIC - Fox Demon",
+      "url": "https://hearthis.at/lordhavemercy-music/fox-demon",
+      "platform": "Hearthis",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 06, 02:52 PM PHT",
+      "found_iso": "2026-12-06T14:52:30.771860+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/lordhavemercy-music/fox-demon/listen/?s=BIs",
+      "preview_checked": true
+    },
+    {
+      "id": "lrdhavemercymusicogstepp_1796539950",
+      "title": "LØRDHAVEMERCY MUSIC - OG Steppa",
+      "url": "https://hearthis.at/lordhavemercy-music/og-steppa",
+      "platform": "Hearthis",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 06, 02:52 PM PHT",
+      "found_iso": "2026-12-06T14:52:30.771860+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/lordhavemercy-music/og-steppa/listen/?s=Nax",
+      "preview_checked": true
+    },
+    {
+      "id": "actgodhowissoulgoldiethe_1796539950",
+      "title": "SoulGoldie - God Is How They Act",
+      "url": "https://hearthis.at/soulgoldie/god-is-how-they-act",
+      "platform": "Hearthis",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 06, 02:52 PM PHT",
+      "found_iso": "2026-12-06T14:52:30.771860+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/soulgoldie/god-is-how-they-act/listen/?s=bTY",
+      "preview_checked": true
+    },
     {
       "id": "championdanflippullrikos_1796501490",
       "title": "Champion - Pull Up (SCHMUX FLIP) ft Riko Dan",
@@ -14,7 +59,8 @@
       "found_at": "Dec 06, 04:11 AM PHT",
       "found_iso": "2026-12-06T04:11:30.564756+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/schmuxmusic/champion-pull-up-schmux-flip-1"
+      "preview_url": "https://soundcloud.com/schmuxmusic/champion-pull-up-schmux-flip-1",
+      "preview_checked": true
     },
     {
       "id": "flowerhurricanerasremixs_1796501490",
@@ -28,7 +74,8 @@
       "found_at": "Dec 06, 04:11 AM PHT",
       "found_iso": "2026-12-06T04:11:30.564756+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/saint-ras/flower-in-a-hurricane-saint"
+      "preview_url": "https://soundcloud.com/saint-ras/flower-in-a-hurricane-saint",
+      "preview_checked": true
     },
     {
       "id": "chicoderulodizzledjeditg_1796501490",
@@ -42,7 +89,8 @@
       "found_at": "Dec 06, 04:11 AM PHT",
       "found_iso": "2026-12-06T04:11:30.564756+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/drjaydizzle/dj-goja-jason-derulo-melody-mi"
+      "preview_url": "https://soundcloud.com/drjaydizzle/dj-goja-jason-derulo-melody-mi",
+      "preview_checked": true
     },
     {
       "id": "belleditmyringspeedbootu_1796501490",
