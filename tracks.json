@@ -1,7 +1,67 @@
 {
-  "last_updated": "Dec 07, 04:12 AM PHT",
-  "total_tracks": 420,
+  "last_updated": "Dec 07, 03:25 PM PHT",
+  "total_tracks": 424,
   "tracks": [
+    {
+      "id": "forgotmesty1ezthey_1796628341",
+      "title": "T.Sty1ez - They Forgot Me",
+      "url": "https://audius.co/T.Sty1ez/they-forgot-me",
+      "platform": "Audius",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 07, 03:25 PM PHT",
+      "found_iso": "2026-12-07T15:25:41.403841+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/rzg4dyZ/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "bastocertifiedlumabeinge_1796628341",
+      "title": "Basto Meets Vtuber Records - MORTEN & TWOLOUD - Certified (lumabeingeternitygirl remix)",
+      "url": "https://audius.co/lumabeingeternitygirl/morten-twoloud-certified-lumabeingeternitygirl-remix-1",
+      "platform": "Audius",
+      "genre": "Trap",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 07, 03:25 PM PHT",
+      "found_iso": "2026-12-07T15:25:41.403841+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/3Gzdoa0/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "gypsyjazzlostmusicpiano_1796628341",
+      "title": "Gypsy U.K. - Lost in the Music (Jazz Piano Mix)",
+      "url": "https://hearthis.at/juergen-nadansky/nadansky-lost-in-the-music-jazz-piano-mix",
+      "platform": "Hearthis",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 07, 03:25 PM PHT",
+      "found_iso": "2026-12-07T15:25:41.403841+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/juergen-nadansky/nadansky-lost-in-the-music-jazz-piano-mix/listen/?s=lAG",
+      "preview_checked": true
+    },
+    {
+      "id": "gracehisinksoulgoldie_1796628341",
+      "title": "SoulGoldie - Ink of His Grace",
+      "url": "https://hearthis.at/soulgoldie/ink-of-his-grace",
+      "platform": "Hearthis",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 07, 03:25 PM PHT",
+      "found_iso": "2026-12-07T15:25:41.403841+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/soulgoldie/ink-of-his-grace/listen/?s=vgn",
+      "preview_checked": true
+    },
     {
       "id": "baianacellodaeledit_1796587924",
       "title": "Baiana (Dael & Cello Edit)",
@@ -14,7 +74,8 @@
       "found_at": "Dec 07, 04:12 AM PHT",
       "found_iso": "2026-12-07T04:12:04.726493+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/hazydael/baiana-dael-cello-edit"
+      "preview_url": "https://soundcloud.com/hazydael/baiana-dael-cello-edit",
+      "preview_checked": true
     },
     {
       "id": "adeleafrodeephouselurrer_1796587924",
