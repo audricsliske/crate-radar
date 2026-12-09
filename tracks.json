@@ -1,7 +1,97 @@
 {
-  "last_updated": "Dec 09, 01:57 AM PHT",
-  "total_tracks": 443,
+  "last_updated": "Dec 09, 11:36 AM PHT",
+  "total_tracks": 449,
   "tracks": [
+    {
+      "id": "freestylehibikillairiemo_1796787377",
+      "title": "HIBIKILLA - IRIE (Money Walk Riddim Freestyle)",
+      "url": "https://audius.co/hibikilla30/hibikilla-irie-money-walk-riddim-freestyle",
+      "platform": "Audius",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 09, 11:36 AM PHT",
+      "found_iso": "2026-12-09T11:36:17.825446+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/95qvEa0/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "alpacaflyfuzeisoxoremixs_1796787377",
+      "title": "Skrillex & ISOxo - fuze (Fly Alpaca Remix)",
+      "url": "https://audius.co/FlyAlpaca_/skrillex-isoxo-fuze-fly-alpaca-remix",
+      "platform": "Audius",
+      "genre": "Dubstep",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 09, 11:36 AM PHT",
+      "found_iso": "2026-12-09T11:36:17.825446+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/g5m3mZW/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "dubgreenluckysabertvvth_1796787377",
+      "title": "Sabertvvth - Lucky Green Dub",
+      "url": "https://audius.co/sabertvvth/sabertvvth-lucky-green-dub",
+      "platform": "Audius",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 09, 11:36 AM PHT",
+      "found_iso": "2026-12-09T11:36:17.825446+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/dy8kwr0/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "citydackjanielsrat_1796787377",
+      "title": "DACK JANIELS - RAT CITY",
+      "url": "https://audius.co/dackjaniels/dack-janiels-rat-city",
+      "platform": "Audius",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 09, 11:36 AM PHT",
+      "found_iso": "2026-12-09T11:36:17.825446+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/WYj0djv/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "kosmoprofundotranscenden_1796787377",
+      "title": "Kosmoprofundo - Transcendência (Transcendence)",
+      "url": "https://hearthis.at/kosmoprofundo/05-transcendencia-transcendence",
+      "platform": "Hearthis",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 09, 11:36 AM PHT",
+      "found_iso": "2026-12-09T11:36:17.825446+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/kosmoprofundo/05-transcendencia-transcendence/listen/?s=xNl",
+      "preview_checked": true
+    },
+    {
+      "id": "alembeyonddoinfiniteinfi_1796787377",
+      "title": "Kosmoprofundo - Além do Infinito (Beyond the Infinite)",
+      "url": "https://hearthis.at/kosmoprofundo/06-alem-do-infinito-beyond-the-infinite",
+      "platform": "Hearthis",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 09, 11:36 AM PHT",
+      "found_iso": "2026-12-09T11:36:17.825446+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/kosmoprofundo/06-alem-do-infinito-beyond-the-infinite/listen/?s=VmU",
+      "preview_checked": true
+    },
     {
       "id": "boycckeditma_1796752663",
       "title": "Ma Boy (CCK Edit)",
@@ -14,7 +104,8 @@
       "found_at": "Dec 09, 01:57 AM PHT",
       "found_iso": "2026-12-09T01:57:43.905247+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/chatchaikuy/maboy"
+      "preview_url": "https://soundcloud.com/chatchaikuy/maboy",
+      "preview_checked": true
     },
     {
       "id": "fossilsfreakygirlguccima_1796752663",
@@ -28,7 +119,8 @@
       "found_at": "Dec 09, 01:57 AM PHT",
       "found_iso": "2026-12-09T01:57:43.905247+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/sevsky/gucci-mane-freaky-girl-sevsky"
+      "preview_url": "https://soundcloud.com/sevsky/gucci-mane-freaky-girl-sevsky",
+      "preview_checked": true
     },
     {
       "id": "copyrightsdeladuepitched_1796752663",
@@ -42,7 +134,8 @@
       "found_at": "Dec 09, 01:57 AM PHT",
       "found_iso": "2026-12-09T01:57:43.905247+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/delachr/sawadika-dela-remix-pitched-up"
+      "preview_url": "https://soundcloud.com/delachr/sawadika-dela-remix-pitched-up",
+      "preview_checked": true
     },
     {
       "id": "afrohousebeatbeautybiebe_1796752663",
@@ -56,7 +149,8 @@
       "found_at": "Dec 09, 01:57 AM PHT",
       "found_iso": "2026-12-09T01:57:43.905247+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/maxschweisshelm/beauty-and-afrobeat"
+      "preview_url": "https://soundcloud.com/maxschweisshelm/beauty-and-afrobeat",
+      "preview_checked": true
     },
     {
       "id": "spockwasted_1796752663",
