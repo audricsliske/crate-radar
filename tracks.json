@@ -1,7 +1,199 @@
 {
-  "last_updated": "Dec 10, 09:58 PM PHT",
-  "total_tracks": 524,
+  "last_updated": "Dec 11, 05:03 PM PHT",
+  "total_tracks": 537,
   "tracks": [
+    {
+      "id": "arilliangonuhnuttinremix_1796979836",
+      "title": "NUTTIN NUH GO SO - TEAM SHAWTY X ARILLIAN REMIX",
+      "url": "https://droploud.com/track/71b13b59-44ba-4f43-a7e2-dbb20b1a5844",
+      "platform": "Droploud",
+      "genre": "Dancehall",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 11, 05:03 PM PHT",
+      "found_iso": "2026-12-11T17:03:56.774923+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/teamshawty/nuttin-nuh-go-so-team-shawty-x"
+    },
+    {
+      "id": "bbyjudoremixwow_1796979836",
+      "title": "BBY WOW [JUDO Remix]",
+      "url": "https://droploud.com/track/f4be1784-fdd2-4f33-b197-760dd3536636",
+      "platform": "Droploud",
+      "genre": "Dancehall",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 11, 05:03 PM PHT",
+      "found_iso": "2026-12-11T17:03:56.774923+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/beatsbyjudo/bby-wow-judo-remix"
+    },
+    {
+      "id": "alteriobakerbaskcombjosh_1796979836",
+      "title": "Josh Baker, Poppy Baskcomb - My Place (Luigi D'Alterio Remix) [FREE DOWNLOAD]",
+      "url": "https://droploud.com/track/5699a133-e57d-4862-8027-16153fb519c4",
+      "platform": "Droploud",
+      "genre": "Discover",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 11, 05:03 PM PHT",
+      "found_iso": "2026-12-11T17:03:56.774923+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/luigi-dalterio-35246999/josh-baker-poppy-baskcomb-my-1"
+    },
+    {
+      "id": "lovethisway_1796979836",
+      "title": "Love This Way (Radio Edit) [Free Download]",
+      "url": "https://soundcloud.com/prodsluggybeats/love-this-way-radio-edit-free",
+      "platform": "SoundCloud",
+      "genre": "Dancehall",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 11, 05:03 PM PHT",
+      "found_iso": "2026-12-11T17:03:56.774923+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/prodsluggybeats/love-this-way-radio-edit-free",
+      "preview_checked": true
+    },
+    {
+      "id": "criminaldamageredithamdi_1796979836",
+      "title": "Sammy Virji x Interplanetary Criminal - Damager (Hamdi VIP Edit) [FREE DOWNLOAD]",
+      "url": "https://soundcloud.com/hamdiofficialmusic/hamdidamagereditvip",
+      "platform": "SoundCloud",
+      "genre": "Trap",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 11, 05:03 PM PHT",
+      "found_iso": "2026-12-11T17:03:56.774923+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/hamdiofficialmusic/hamdidamagereditvip",
+      "preview_checked": true
+    },
+    {
+      "id": "2circuitcuzeternalmother_1796979836",
+      "title": "StudioStargazer.Org - SISTA CUZ — Motherboard (Eternal Circuit) - Take 2",
+      "url": "https://audius.co/studiostargazer/sista-cuz-—-motherboard-eternal-circuit-take-2",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 11, 05:03 PM PHT",
+      "found_iso": "2026-12-11T17:03:56.774923+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/VB6qV9/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "2cuzdancefloorexeorgsist_1796979836",
+      "title": "StudioStargazer.Org - SISTA CUZ — Waistline.exe (Dancefloor Update) - Take 2",
+      "url": "https://audius.co/studiostargazer/sista-cuz-—-waistlineexe-dancefloor-update-take-2",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 11, 05:03 PM PHT",
+      "found_iso": "2026-12-11T17:03:56.774923+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/2VXb441/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "2cuzdesignererrorglitchl_1796979836",
+      "title": "StudioStargazer.Org - SISTA CUZ — Pretty Little Glitch (Designer Error) - Take 2",
+      "url": "https://audius.co/studiostargazer/sista-cuz-—-pretty-little-glitch-designer-error-take-2",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 11, 05:03 PM PHT",
+      "found_iso": "2026-12-11T17:03:56.774923+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/P6RgV25/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "alpacabuzzflyominous_1796979836",
+      "title": "Fly Alpaca - OMINOUS BUZZ",
+      "url": "https://audius.co/FlyAlpaca_/ominous-buzz",
+      "platform": "Audius",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 11, 05:03 PM PHT",
+      "found_iso": "2026-12-11T17:03:56.774923+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/95kvWRO/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "alpacadeadflylimitnoisia_1796979836",
+      "title": "Noisia & The Upbeats - Dead Limit (Fly Alpaca Remix)",
+      "url": "https://audius.co/FlyAlpaca_/noisia-the-upbeats-dead-limit-fly-alpaca-remix",
+      "platform": "Audius",
+      "genre": "Dubstep",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 11, 05:03 PM PHT",
+      "found_iso": "2026-12-11T17:03:56.774923+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/5BMwAo7/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "asskatmunchkinoffoptimus_1796979836",
+      "title": "OptimusGrind Vs Munchkin Kat - Party Your Ass Off",
+      "url": "https://audius.co/OptimusGrind/optimusgrind-vs-munchkin-kat-party-your-ass-off",
+      "platform": "Audius",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 11, 05:03 PM PHT",
+      "found_iso": "2026-12-11T17:03:56.774923+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/lZaQN7Z/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "alpacabreachflygrimejuel_1796979836",
+      "title": "RL Grime & Juelz - Breach (Fly Alpaca Remix)",
+      "url": "https://audius.co/FlyAlpaca_/rl-grime-juelz-breach-fly-alpaca-remix",
+      "platform": "Audius",
+      "genre": "Trap",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 11, 05:03 PM PHT",
+      "found_iso": "2026-12-11T17:03:56.774923+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/7PoX8ZP/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "1920114adcollingsfatcatf_1796979836",
+      "title": "Nick Collings - UP FM Ad - Fatcat presents Warp 4 (19 November 2011)",
+      "url": "https://hearthis.at/nickcollings/nov11-fatcat-warp-4",
+      "platform": "Hearthis",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 11, 05:03 PM PHT",
+      "found_iso": "2026-12-11T17:03:56.774923+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/nickcollings/nov11-fatcat-warp-4/listen/?s=tNO",
+      "preview_checked": true
+    },
     {
       "id": "badbunnycortezdakitiiamc_1796911082",
       "title": "Bad Bunny X Jhay Cortez - DAKITI (iamcalypto Remix)",
@@ -14,7 +206,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/dj-calypto-1/bad-bunny-x-jhay-cortez-dakiti"
+      "preview_url": "https://soundcloud.com/dj-calypto-1/bad-bunny-x-jhay-cortez-dakiti",
+      "preview_checked": true
     },
     {
       "id": "addictedhamaralarrylaten_1796911082",
@@ -28,7 +221,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/haemaerae-228227486/addicted-larry-latenight-ha-ma"
+      "preview_url": "https://soundcloud.com/haemaerae-228227486/addicted-larry-latenight-ha-ma",
+      "preview_checked": true
     },
     {
       "id": "editgrooverjohnollysshad_1796911082",
@@ -42,7 +236,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/ollywattmusic/shadows-john-summit-ollys"
+      "preview_url": "https://soundcloud.com/ollywattmusic/shadows-john-summit-ollys",
+      "preview_checked": true
     },
     {
       "id": "chriscoastdancesjuslakeo_1796911082",
@@ -56,7 +251,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/west-coast-residencyedits/chris-lake-ft-dances-operator"
+      "preview_url": "https://soundcloud.com/west-coast-residencyedits/chris-lake-ft-dances-operator",
+      "preview_checked": true
     },
     {
       "id": "12ciaradeitzeditgiovanni_1796911082",
@@ -70,7 +266,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/giovannideitz/ciara-1-2-step-giovanni-deitz"
+      "preview_url": "https://soundcloud.com/giovannideitz/ciara-1-2-step-giovanni-deitz",
+      "preview_checked": true
     },
     {
       "id": "editeyotwinpawsarollingw_1796911082",
@@ -84,7 +281,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/user-226695969/pawsa-worldwide-eyotwin"
+      "preview_url": "https://soundcloud.com/user-226695969/pawsa-worldwide-eyotwin",
+      "preview_checked": true
     },
     {
       "id": "disclosurelatchremixrowk_1796911082",
@@ -98,7 +296,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/rowkamusic/disclosure-sam-smith-latch"
+      "preview_url": "https://soundcloud.com/rowkamusic/disclosure-sam-smith-latch",
+      "preview_checked": true
     },
     {
       "id": "adrielarduinocaneditface_1796911082",
@@ -112,7 +311,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/adri-arduino/pocker-face-adriel-arduino-1"
+      "preview_url": "https://soundcloud.com/adri-arduino/pocker-face-adriel-arduino-1",
+      "preview_checked": true
     },
     {
       "id": "burialdjhoodpoliticspush_1796911082",
@@ -126,7 +326,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/hoodpoliburner/burialremix"
+      "preview_url": "https://soundcloud.com/hoodpoliburner/burialremix",
+      "preview_checked": true
     },
     {
       "id": "agustinbarraginieditleiv_1796911082",
@@ -140,7 +341,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/user-977231467/barragini-agustin-leiva-1"
+      "preview_url": "https://soundcloud.com/user-977231467/barragini-agustin-leiva-1",
+      "preview_checked": true
     },
     {
       "id": "aguileraandyravebodybuyc_1796911082",
@@ -154,7 +356,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/dbmafiarecordings12/marshall-jefferson-x-christina-aguilera-move-your-body-man-andyrave-edit"
+      "preview_url": "https://soundcloud.com/dbmafiarecordings12/marshall-jefferson-x-christina-aguilera-move-your-body-man-andyrave-edit",
+      "preview_checked": true
     },
     {
       "id": "6acigodebeauzflowergtahu_1796911082",
@@ -168,7 +371,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/beauzworld/gta-6-flower-in-a-hurricane"
+      "preview_url": "https://soundcloud.com/beauzworld/gta-6-flower-in-a-hurricane",
+      "preview_checked": true
     },
     {
       "id": "canholdmacklemoreremixus_1796911082",
@@ -182,7 +386,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/vortek-s/macklemore-cant-hold-us"
+      "preview_url": "https://soundcloud.com/vortek-s/macklemore-cant-hold-us",
+      "preview_checked": true
     },
     {
       "id": "gimsparisienneremixroysi_1796911082",
@@ -196,7 +401,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/simon_royy/gims-parisienne-simon-roy-1"
+      "preview_url": "https://soundcloud.com/simon_royy/gims-parisienne-simon-roy-1",
+      "preview_checked": true
     },
     {
       "id": "boysdaltondoneditpartyto_1796911082",
@@ -210,7 +416,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/dalton_twotone/party-with-the-boys-don"
+      "preview_url": "https://soundcloud.com/dalton_twotone/party-with-the-boys-don",
+      "preview_checked": true
     },
     {
       "id": "anotreditemilylinesnable_1796911082",
@@ -224,7 +431,8 @@
       "found_at": "Dec 10, 09:58 PM PHT",
       "found_iso": "2026-12-10T21:58:02.176491+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/nabler/anotr-emily-warren-silver"
+      "preview_url": "https://soundcloud.com/nabler/anotr-emily-warren-silver",
+      "preview_checked": true
     },
     {
       "id": "highskyspekt1_1796911082",
