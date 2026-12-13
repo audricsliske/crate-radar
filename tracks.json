@@ -1,7 +1,66 @@
 {
-  "last_updated": "Dec 13, 05:53 AM PHT",
-  "total_tracks": 561,
+  "last_updated": "Dec 13, 08:49 PM PHT",
+  "total_tracks": 565,
   "tracks": [
+    {
+      "id": "chainsmokersfliprobyrose_1797166167",
+      "title": "The Chainsmokers feat. ROZES - Roses (ROBY Flip)",
+      "url": "https://droploud.com/track/a4ebce88-b100-4601-8922-d10cfb6b1891",
+      "platform": "Droploud",
+      "genre": "Dubstep",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 13, 08:49 PM PHT",
+      "found_iso": "2026-12-13T20:49:27.416263+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/robywav/roses"
+    },
+    {
+      "id": "blushchromecollectivedee_1797166167",
+      "title": "KUMO Collective - Blush & Pala Chrome - Deep Dive",
+      "url": "https://audius.co/kumocollective/blush-pala-chrome-deep-dive",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 13, 08:49 PM PHT",
+      "found_iso": "2026-12-13T20:49:27.416263+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/EJw63xJ/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "ayoojayneroshattawale_1797166167",
+      "title": "Nero_jay - Ayoo-Shatta Wale",
+      "url": "https://audius.co/nero_jay/ayoo-shatta-wale-4",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 13, 08:49 PM PHT",
+      "found_iso": "2026-12-13T20:49:27.416263+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/qGk1jom/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "djexclusivefanhihopiikar_1797166167",
+      "title": "[Fan Exclusive] TBT HIHOP II TRAP - DJ KARTED SUPASTERO",
+      "url": "https://hearthis.at/supastero/tbt-hihop-ii-trap-dj-karted",
+      "platform": "Hearthis",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 13, 08:49 PM PHT",
+      "found_iso": "2026-12-13T20:49:27.416263+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://preview.hearthis.at/files/d8b2b3dc7e8439a5da9c1f713432adf3.mp3",
+      "preview_checked": true
+    },
     {
       "id": "5casaenlamashuppacksufie_1797112399",
       "title": "En La Casa VOL.5 - MASHUP PACK @Sufienlacasa",
@@ -14,7 +73,8 @@
       "found_at": "Dec 13, 05:53 AM PHT",
       "found_iso": "2026-12-13T05:53:19.884483+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/sufi-en-la-casa/en-la-casa-vol-5"
+      "preview_url": "https://soundcloud.com/sufi-en-la-casa/en-la-casa-vol-5",
+      "preview_checked": true
     },
     {
       "id": "flipnotype_1797112399",
@@ -28,7 +88,8 @@
       "found_at": "Dec 13, 05:53 AM PHT",
       "found_iso": "2026-12-13T05:53:19.884483+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/flybassmusic/no-type-flip"
+      "preview_url": "https://soundcloud.com/flybassmusic/no-type-flip",
+      "preview_checked": true
     },
     {
       "id": "5hoursalealfadeelfelixla_1797112399",
@@ -42,7 +103,8 @@
       "found_at": "Dec 13, 05:53 AM PHT",
       "found_iso": "2026-12-13T05:53:19.884483+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/5hoursmusic2/el-alfa-la-mama-de-la-mama"
+      "preview_url": "https://soundcloud.com/5hoursmusic2/el-alfa-la-mama-de-la-mama",
+      "preview_checked": true
     },
     {
       "id": "afrodriveedithugelletman_1797112399",
@@ -56,7 +118,8 @@
       "found_at": "Dec 13, 05:53 AM PHT",
       "found_iso": "2026-12-13T05:53:19.884483+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/manu4/hugel-sega-ofc-let-me-drive"
+      "preview_url": "https://soundcloud.com/manu4/hugel-sega-ofc-let-me-drive",
+      "preview_checked": true
     },
     {
       "id": "5hoursbandcampgoosebumps_1797112399",
@@ -70,7 +133,8 @@
       "found_at": "Dec 13, 05:53 AM PHT",
       "found_iso": "2026-12-13T05:53:19.884483+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/5hoursmusic2/travis-scott-goosebumps-mike-2"
+      "preview_url": "https://soundcloud.com/5hoursmusic2/travis-scott-goosebumps-mike-2",
+      "preview_checked": true
     },
     {
       "id": "khalilofffsnoozestatetem_1797112399",
