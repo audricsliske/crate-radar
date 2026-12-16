@@ -1,7 +1,67 @@
 {
-  "last_updated": "Dec 17, 12:56 AM PHT",
-  "total_tracks": 618,
+  "last_updated": "Dec 17, 07:54 AM PHT",
+  "total_tracks": 622,
   "tracks": [
+    {
+      "id": "afroapplyendhouseremixsi_1797465241",
+      "title": "SIENNA SPIRO - The End Of The World (APPLY Afro House Remix) [FREE DOWNLOAD]",
+      "url": "https://soundcloud.com/drillianomusic/sienna-spiro-the-end-of-the-world-apply-afro-house-remix-5",
+      "platform": "SoundCloud",
+      "genre": "Afro House",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 17, 07:54 AM PHT",
+      "found_iso": "2026-12-17T07:54:01.637491+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/drillianomusic/sienna-spiro-the-end-of-the-world-apply-afro-house-remix-5",
+      "preview_checked": true
+    },
+    {
+      "id": "hbklilnosweat_1797465241",
+      "title": "Lil HBK - HBK - NO SWEAT",
+      "url": "https://audius.co/lilhbk/hbk-no-sweat",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 17, 07:54 AM PHT",
+      "found_iso": "2026-12-17T07:54:01.637491+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/W0A8RwB/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "bigbiznizdonskartelteeja_1797465241",
+      "title": "Vybz Kartel - Big Bizniz (ft Teejay) [Dons]",
+      "url": "https://audius.co/vybzkartel/big-bizniz-ft-teejay-dons",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 17, 07:54 AM PHT",
+      "found_iso": "2026-12-17T07:54:01.637491+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/MGOyvgo/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "2026kartelvybz_1797465241",
+      "title": "Vybz Kartel - 2026",
+      "url": "https://audius.co/vybzkartel/2026",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 17, 07:54 AM PHT",
+      "found_iso": "2026-12-17T07:54:01.637491+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/Y5plQlK/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
     {
       "id": "gooninmulletprettyreview_1797440197",
       "title": "Pretty Sweet - I'm Goonin' (ft. Mullet Review)",
@@ -14,7 +74,8 @@
       "found_at": "Dec 17, 12:56 AM PHT",
       "found_iso": "2026-12-17T00:56:37.832975+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/prettysweet2/pretty-sweet-im-goonin"
+      "preview_url": "https://soundcloud.com/prettysweet2/pretty-sweet-im-goonin",
+      "preview_checked": true
     },
     {
       "id": "boysdelaflippartywith_1797440197",
@@ -28,7 +89,8 @@
       "found_at": "Dec 17, 12:56 AM PHT",
       "found_iso": "2026-12-17T00:56:37.832975+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/delachr/party-with-the-boys-dela-flip"
+      "preview_url": "https://soundcloud.com/delachr/party-with-the-boys-dela-flip",
+      "preview_checked": true
     },
     {
       "id": "allchristmasdelaflipforw_1797440197",
@@ -42,7 +104,8 @@
       "found_at": "Dec 17, 12:56 AM PHT",
       "found_iso": "2026-12-17T00:56:37.832975+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/delachr/all-i-want-for-christmas-1"
+      "preview_url": "https://soundcloud.com/delachr/all-i-want-for-christmas-1",
+      "preview_checked": true
     },
     {
       "id": "afrobiscitzbonezcamoraho_1797440197",
