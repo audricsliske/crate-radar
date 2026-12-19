@@ -1,7 +1,37 @@
 {
-  "last_updated": "Dec 20, 12:49 AM PHT",
-  "total_tracks": 687,
+  "last_updated": "Dec 20, 05:04 AM PHT",
+  "total_tracks": 689,
   "tracks": [
+    {
+      "id": "cryptunehazaarnakhre_1797714243",
+      "title": "CRYPTUNE - Nakhre Hazaar",
+      "url": "https://audius.co/CRYPTUNE/nakhre-hazaar",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 20, 05:04 AM PHT",
+      "found_iso": "2026-12-20T05:04:03.061219+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/bllOQy/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "anormalbigxobvsbygirlhai_1797714243",
+      "title": "Jolike trap Haïti - GIRL VIPÈRE _ by BigXo_ANORMAL_BVS",
+      "url": "https://hearthis.at/jolike-trap-haiti/bigzo-anomal",
+      "platform": "Hearthis",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 20, 05:04 AM PHT",
+      "found_iso": "2026-12-20T05:04:03.061219+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/jolike-trap-haiti/bigzo-anomal/listen/?s=74P",
+      "preview_checked": true
+    },
     {
       "id": "dancehalldellareina_1797698957",
       "title": "La Reina Del Dancehall (FREE DOWNLOAD)",
