@@ -1,7 +1,51 @@
 {
-  "last_updated": "Dec 21, 12:55 PM PHT",
-  "total_tracks": 720,
+  "last_updated": "Dec 21, 10:44 PM PHT",
+  "total_tracks": 723,
   "tracks": [
+    {
+      "id": "blidteditfacegagaladypok_1797864263",
+      "title": "LADY GAGA - POKER FACE (BLIDT TRAP EDIT)",
+      "url": "https://droploud.com/track/45eb3e18-4b63-46c5-866d-b39cdd364399",
+      "platform": "Droploud",
+      "genre": "Trap",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 21, 10:44 PM PHT",
+      "found_iso": "2026-12-21T22:44:23.758289+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/blidttttt/lady-gaga-poker-face-blidt-2"
+    },
+    {
+      "id": "bncelebdopehavyrecordzwe_1797864263",
+      "title": "Dope Celeb Bn Havy weight @Zamacha Recordz",
+      "url": "https://hearthis.at/dope-celeb/dope-celeb-bn-havy-weightzamacha-recordz",
+      "platform": "Hearthis",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 21, 10:44 PM PHT",
+      "found_iso": "2026-12-21T22:44:23.758289+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/dope-celeb/dope-celeb-bn-havy-weightzamacha-recordz/listen/?s=0YE",
+      "preview_checked": true
+    },
+    {
+      "id": "cutgypsyhatkafkaminirech_1797864263",
+      "title": "Gypsy U.K. - Kafka hat Recht Mini Cut",
+      "url": "https://hearthis.at/juergen-nadansky/nadansky-kafka-hat-recht-mini-cut",
+      "platform": "Hearthis",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 21, 10:44 PM PHT",
+      "found_iso": "2026-12-21T22:44:23.758289+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/juergen-nadansky/nadansky-kafka-hat-recht-mini-cut/listen/?s=d82",
+      "preview_checked": true
+    },
     {
       "id": "booceespekt1wadda_1797828929",
       "title": "Spekt1 - Boocee Wadda",
