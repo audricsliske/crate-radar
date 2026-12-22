@@ -1,7 +1,52 @@
 {
-  "last_updated": "Dec 22, 09:46 PM PHT",
-  "total_tracks": 737,
+  "last_updated": "Dec 23, 06:52 AM PHT",
+  "total_tracks": 740,
   "tracks": [
+    {
+      "id": "eliminastatic_1797979979",
+      "title": "ELIMINA - Static",
+      "url": "https://audius.co/ELIMINAMusic/static",
+      "platform": "Audius",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 23, 06:52 AM PHT",
+      "found_iso": "2026-12-23T06:52:59.975012+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/Yo9Qr/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "blk99fluxneongen_1797979979",
+      "title": "Neongen - FLUX (w/ BLK99)",
+      "url": "https://audius.co/neongen/flux-w-blk99",
+      "platform": "Audius",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 23, 06:52 AM PHT",
+      "found_iso": "2026-12-23T06:52:59.975012+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/YYxXBXK/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "asherincryjoshuasirentu_1797979979",
+      "title": "Joshua Tu (杜璟瑜) & Asherin - Siren Cry",
+      "url": "https://audius.co/jtuworldwide/joshua-tu-杜璟瑜-asherin-siren-cry",
+      "platform": "Audius",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 23, 06:52 AM PHT",
+      "found_iso": "2026-12-23T06:52:59.975012+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/WYXRJGk/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
     {
       "id": "2040lamashupmashupspackp_1797947193",
       "title": "MASHUP PACK REGGAETON - La Previa 20 (40 Mashups)",
@@ -14,7 +59,8 @@
       "found_at": "Dec 22, 09:46 PM PHT",
       "found_iso": "2026-12-22T21:46:33.812640+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/ivanortizdj/mashup-pack-laprevia20"
+      "preview_url": "https://soundcloud.com/ivanortizdj/mashup-pack-laprevia20",
+      "preview_checked": true
     },
     {
       "id": "blackkhalifaremixtomilez_1797947193",
@@ -28,7 +74,8 @@
       "found_at": "Dec 22, 09:46 PM PHT",
       "found_iso": "2026-12-22T21:46:33.812640+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/to_milez/wiz-khalifa-black-and-yellow"
+      "preview_url": "https://soundcloud.com/to_milez/wiz-khalifa-black-and-yellow",
+      "preview_checked": true
     },
     {
       "id": "distinctminutemotiveremi_1797947193",
@@ -42,7 +89,8 @@
       "found_at": "Dec 22, 09:46 PM PHT",
       "found_iso": "2026-12-22T21:46:33.812640+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/sfamofficial/distinct-motive-wait-a-1"
+      "preview_url": "https://soundcloud.com/sfamofficial/distinct-motive-wait-a-1",
+      "preview_checked": true
     },
     {
       "id": "23cutdelak3vnpreviewuych_1797947193",
@@ -56,7 +104,8 @@
       "found_at": "Dec 22, 09:46 PM PHT",
       "found_iso": "2026-12-22T21:46:33.812640+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/whoisk3vn/preview-23-x-u-nh-u-ch-dela-x"
+      "preview_url": "https://soundcloud.com/whoisk3vn/preview-23-x-u-nh-u-ch-dela-x",
+      "preview_checked": true
     },
     {
       "id": "chezidekcityconquerdemlo_1797947193",
