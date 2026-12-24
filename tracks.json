@@ -1,7 +1,112 @@
 {
-  "last_updated": "Dec 24, 09:35 PM PHT",
-  "total_tracks": 780,
+  "last_updated": "Dec 25, 06:38 AM PHT",
+  "total_tracks": 787,
   "tracks": [
+    {
+      "id": "alivebootlegfliphardstyl_1798151916",
+      "title": "G Flip - The Worst Person Alive (Sytryx Hardstyle Bootleg) [FREE DOWNLOAD]",
+      "url": "https://soundcloud.com/sytryxmusic/g-flip-the-worst-person-alive-sytryx-hardstyle-bootleg-free-download",
+      "platform": "SoundCloud",
+      "genre": "Dancehall",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 25, 06:38 AM PHT",
+      "found_iso": "2026-12-25T06:38:36.324909+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/sytryxmusic/g-flip-the-worst-person-alive-sytryx-hardstyle-bootleg-free-download",
+      "preview_checked": true
+    },
+    {
+      "id": "aceteebeatsbygodlivemiss_1798151916",
+      "title": "Godlive - Mission (prod by Raiz Music & AceTee Beats)",
+      "url": "https://hearthis.at/godlive/godlive-mission-prod-by-raiz-music-acetee-beats",
+      "platform": "Hearthis",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 25, 06:38 AM PHT",
+      "found_iso": "2026-12-25T06:38:36.324909+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/godlive/godlive-mission-prod-by-raiz-music-acetee-beats/listen/?s=Ivc",
+      "preview_checked": true
+    },
+    {
+      "id": "artemisdjcassyjams_1798151916",
+      "title": "djcassyjams - Artemis",
+      "url": "https://hearthis.at/djcassyjams/artemis",
+      "platform": "Hearthis",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 25, 06:38 AM PHT",
+      "found_iso": "2026-12-25T06:38:36.324909+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/djcassyjams/artemis/listen/?s=qGZ",
+      "preview_checked": true
+    },
+    {
+      "id": "djcassyjamshelen_1798151916",
+      "title": "djcassyjams - Helen",
+      "url": "https://hearthis.at/djcassyjams/helen",
+      "platform": "Hearthis",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 25, 06:38 AM PHT",
+      "found_iso": "2026-12-25T06:38:36.324909+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/djcassyjams/helen/listen/?s=dHS",
+      "preview_checked": true
+    },
+    {
+      "id": "djcassyjamseuryale_1798151916",
+      "title": "djcassyjams - Euryale",
+      "url": "https://hearthis.at/djcassyjams/euryale",
+      "platform": "Hearthis",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 25, 06:38 AM PHT",
+      "found_iso": "2026-12-25T06:38:36.324909+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/djcassyjams/euryale/listen/?s=kC2",
+      "preview_checked": true
+    },
+    {
+      "id": "djcassyjamsgorgonsisters_1798151916",
+      "title": "djcassyjams - Gorgon Sisters",
+      "url": "https://hearthis.at/djcassyjams/gorgon-sisters",
+      "platform": "Hearthis",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 25, 06:38 AM PHT",
+      "found_iso": "2026-12-25T06:38:36.324909+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/djcassyjams/gorgon-sisters/listen/?s=6wM",
+      "preview_checked": true
+    },
+    {
+      "id": "djcassyjamspersephone_1798151916",
+      "title": "djcassyjams - Persephone",
+      "url": "https://hearthis.at/djcassyjams/persephone",
+      "platform": "Hearthis",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 25, 06:38 AM PHT",
+      "found_iso": "2026-12-25T06:38:36.324909+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/djcassyjams/persephone/listen/?s=OSz",
+      "preview_checked": true
+    },
     {
       "id": "1186djseditslivemashuppa_1798119313",
       "title": "(18 FREE Mashup,Live Edits Pack 6DJs) REGGAETON Para Siempre Vol.1",
@@ -14,7 +119,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/adri-perez-133425262/15-free-mashup-live-edits-pack"
+      "preview_url": "https://soundcloud.com/adri-perez-133425262/15-free-mashup-live-edits-pack",
+      "preview_checked": true
     },
     {
       "id": "nutcracker_1798119313",
@@ -28,7 +134,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/whzly/nutcracker"
+      "preview_url": "https://soundcloud.com/whzly/nutcracker",
+      "preview_checked": true
     },
     {
       "id": "drifteditharuntokyotrizh_1798119313",
@@ -42,7 +149,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/trizhaharun/tokyo-drift-trizha-harun-edit-3"
+      "preview_url": "https://soundcloud.com/trizhaharun/tokyo-drift-trizha-harun-edit-3",
+      "preview_checked": true
     },
     {
       "id": "editharuntrizhawannabe_1798119313",
@@ -56,7 +164,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/trizhaharun/wannabe-trizha-harun-edit-4"
+      "preview_url": "https://soundcloud.com/trizhaharun/wannabe-trizha-harun-edit-4",
+      "preview_checked": true
     },
     {
       "id": "boyseditpartyracowith_1798119313",
@@ -70,7 +179,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/raco-wu/party-with-boys-raco-edit"
+      "preview_url": "https://soundcloud.com/raco-wu/party-with-boys-raco-edit",
+      "preview_checked": true
     },
     {
       "id": "2026afrobonarrivobottaro_1798119313",
@@ -84,7 +194,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/5hoursmusic2/xmas-afro-pack-2026-w-lino"
+      "preview_url": "https://soundcloud.com/5hoursmusic2/xmas-afro-pack-2026-w-lino",
+      "preview_checked": true
     },
     {
       "id": "1cortexpackpeacepresentv_1798119313",
@@ -98,7 +209,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/cortexoandpeace/cortex_o-peace-present-winter"
+      "preview_url": "https://soundcloud.com/cortexoandpeace/cortex_o-peace-present-winter",
+      "preview_checked": true
     },
     {
       "id": "afroalfonsoallchristmase_1798119313",
@@ -112,7 +224,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/girolamo-fantauzzo/mariah-carey-all-i-want-for-christmas-is-you-effegi-alfonso-spataro-afrohouse"
+      "preview_url": "https://soundcloud.com/girolamo-fantauzzo/mariah-carey-all-i-want-for-christmas-is-you-effegi-alfonso-spataro-afrohouse",
+      "preview_checked": true
     },
     {
       "id": "bloodcoasteyeshayatjorda_1798119313",
@@ -126,7 +239,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/west-coast-residencyedits/tove-lo-blood-in-your-eyes-max"
+      "preview_url": "https://soundcloud.com/west-coast-residencyedits/tove-lo-blood-in-your-eyes-max",
+      "preview_checked": true
     },
     {
       "id": "ariciawabaraccodowneditf_1798119313",
@@ -140,7 +254,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/mario_arici/federico-baracco-awa-sane-lay"
+      "preview_url": "https://soundcloud.com/mario_arici/federico-baracco-awa-sane-lay",
+      "preview_checked": true
     },
     {
       "id": "cl1ckeditincitlippsmacca_1798119313",
@@ -154,7 +269,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/maccabihouse/rock-it-editt"
+      "preview_url": "https://soundcloud.com/maccabihouse/rock-it-editt",
+      "preview_checked": true
     },
     {
       "id": "cancinquinocopyrightedit_1798119313",
@@ -168,7 +284,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/andrea-cinquino/cinquino-firera-ita-cant-get-1"
+      "preview_url": "https://soundcloud.com/andrea-cinquino/cinquino-firera-ita-cant-get-1",
+      "preview_checked": true
     },
     {
       "id": "dunisconoremixstatic_1798119313",
@@ -182,7 +299,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/melodicforest/assdunisco"
+      "preview_url": "https://soundcloud.com/melodicforest/assdunisco",
+      "preview_checked": true
     },
     {
       "id": "chrisdidierdjgrandheaven_1798119313",
@@ -196,7 +314,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/timgrand-music/didier-sinclair-dj-chris-pi-1"
+      "preview_url": "https://soundcloud.com/timgrand-music/didier-sinclair-dj-chris-pi-1",
+      "preview_checked": true
     },
     {
       "id": "bignardijoshwamindmyremi_1798119313",
@@ -210,7 +329,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/sambignardi/joshwa-out-of-my-mind-sam"
+      "preview_url": "https://soundcloud.com/sambignardi/joshwa-out-of-my-mind-sam",
+      "preview_checked": true
     },
     {
       "id": "andersonbournebrunellofi_1798119313",
@@ -224,7 +344,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/andersonbourne/brunello-science-fiction-1"
+      "preview_url": "https://soundcloud.com/andersonbourne/brunello-science-fiction-1",
+      "preview_checked": true
     },
     {
       "id": "biggereditgreenhadidprin_1798119313",
@@ -238,7 +359,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/trent_hadid/green-velvet-bigger-than"
+      "preview_url": "https://soundcloud.com/trent_hadid/green-velvet-bigger-than",
+      "preview_checked": true
     },
     {
       "id": "aredepecheeditmodepeople_1798119313",
@@ -252,7 +374,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/paranormalsociety/depeche-mode-people-are-people"
+      "preview_url": "https://soundcloud.com/paranormalsociety/depeche-mode-people-are-people",
+      "preview_checked": true
     },
     {
       "id": "amarabriancoatfurreworks_1798119313",
@@ -266,7 +389,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/brian-smith-145608497/fur-coat-you-i-brian-smith-1"
+      "preview_url": "https://soundcloud.com/brian-smith-145608497/fur-coat-you-i-brian-smith-1",
+      "preview_checked": true
     },
     {
       "id": "editforstripesyou_1798119313",
@@ -280,7 +404,8 @@
       "found_at": "Dec 24, 09:35 PM PHT",
       "found_iso": "2026-12-24T21:35:13.547793+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/stripesdidthat/f-for-you-stripes-edit-1"
+      "preview_url": "https://soundcloud.com/stripesdidthat/f-for-you-stripes-edit-1",
+      "preview_checked": true
     },
     {
       "id": "005daawtazdubsrebelslug_1798119313",
