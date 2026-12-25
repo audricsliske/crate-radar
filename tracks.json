@@ -1,7 +1,37 @@
 {
-  "last_updated": "Dec 25, 06:38 AM PHT",
-  "total_tracks": 787,
+  "last_updated": "Dec 25, 01:27 PM PHT",
+  "total_tracks": 789,
   "tracks": [
+    {
+      "id": "azillionbiahomewrecker_1798176432",
+      "title": "Azillion - homewrecker (feat. BIA)",
+      "url": "https://audius.co/Azillion/homewrecker-feat-bia",
+      "platform": "Audius",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 25, 01:27 PM PHT",
+      "found_iso": "2026-12-25T13:27:12.210516+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/4klV9Ob/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "brokixfinalnazaarperdido_1798176432",
+      "title": "BROKIX - SUEÑOS PERDIDOS (NAZAAR REMIX) [FINAL]",
+      "url": "https://audius.co/NAZAAR/brokix-sueños-perdidos-nazaar-remix-final",
+      "platform": "Audius",
+      "genre": "Trap",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 25, 01:27 PM PHT",
+      "found_iso": "2026-12-25T13:27:12.210516+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/8Oy19yW/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
     {
       "id": "alivebootlegfliphardstyl_1798151916",
       "title": "G Flip - The Worst Person Alive (Sytryx Hardstyle Bootleg) [FREE DOWNLOAD]",
