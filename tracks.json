@@ -1,7 +1,22 @@
 {
-  "last_updated": "Dec 25, 09:26 PM PHT",
-  "total_tracks": 793,
+  "last_updated": "Dec 26, 06:39 AM PHT",
+  "total_tracks": 794,
   "tracks": [
+    {
+      "id": "christmascryptunefeelsho_1798238345",
+      "title": "CRYPTUNE - Christmas Feels Like Home",
+      "url": "https://audius.co/CRYPTUNE/christmas-feels-like-home",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 26, 06:39 AM PHT",
+      "found_iso": "2026-12-26T06:39:05.491991+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/aBqrdYE/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
     {
       "id": "extendedsguerramininicop_1798205166",
       "title": "MINI EXTENDEDS FREE PACK (REGGAETON, TRAP, URBAN) NICO GUERRA",
@@ -14,7 +29,8 @@
       "found_at": "Dec 25, 09:26 PM PHT",
       "found_iso": "2026-12-25T21:26:06.720227+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/nicoguerradj/mini-extendeds-free-pack"
+      "preview_url": "https://soundcloud.com/nicoguerradj/mini-extendeds-free-pack",
+      "preview_checked": true
     },
     {
       "id": "afinitydisturbiaremixrih_1798205166",
@@ -28,7 +44,8 @@
       "found_at": "Dec 25, 09:26 PM PHT",
       "found_iso": "2026-12-25T21:26:06.720227+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/musicbyafinity/disturbia-remix"
+      "preview_url": "https://soundcloud.com/musicbyafinity/disturbia-remix",
+      "preview_checked": true
     },
     {
       "id": "drinkinedge_1798205166",
