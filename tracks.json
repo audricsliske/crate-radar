@@ -1,7 +1,127 @@
 {
-  "last_updated": "Dec 26, 08:44 PM PHT",
-  "total_tracks": 800,
+  "last_updated": "Dec 27, 05:36 AM PHT",
+  "total_tracks": 808,
   "tracks": [
+    {
+      "id": "bootlegcantaloopfantasia_1798320960",
+      "title": "US3 - Cantaloop (Flip Fantasia) (Topa Bootleg Mix) FREE DOWNLOAD",
+      "url": "https://soundcloud.com/topabodymovin/us3-cantalop-flip-fantasia-topa-bootleg-mix",
+      "platform": "SoundCloud",
+      "genre": "Dancehall",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 27, 05:36 AM PHT",
+      "found_iso": "2026-12-27T05:36:00.032739+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/topabodymovin/us3-cantalop-flip-fantasia-topa-bootleg-mix",
+      "preview_checked": true
+    },
+    {
+      "id": "benassibennycamouflycine_1798320960",
+      "title": "Benny Benassi - Cinema (Skrillex Remix - camoufly Secret Edit)",
+      "url": "https://audius.co/camouflybeats/benny-benassi-cinema-skrillex-remix-camoufly-secret-edit",
+      "platform": "Audius",
+      "genre": "Dubstep",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 27, 05:36 AM PHT",
+      "found_iso": "2026-12-27T05:36:00.032739+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/7ayVpA/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "allwackbadbenzkillaliker_1798320960",
+      "title": "Virus Syndicate - Bad Like We (ft. Killa Benz) (allwack Remix)",
+      "url": "https://audius.co/allwack/virus-syndicate-bad-like-we-ft-killa-benz-allwack-remix",
+      "platform": "Audius",
+      "genre": "Dubstep",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 27, 05:36 AM PHT",
+      "found_iso": "2026-12-27T05:36:00.032739+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/zE9vaJ7/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "18e2u181920clipzdiary_1798320960",
+      "title": "18e2u18_19-20 - diary clipz",
+      "url": "https://audius.co/storydiscounter/diary-clipz",
+      "platform": "Audius",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 27, 05:36 AM PHT",
+      "found_iso": "2026-12-27T05:36:00.032739+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/PgJm3RR/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "contestnghtmreremixstree_1798320960",
+      "title": "NGHTMRE - STREET (REMIX CONTEST)",
+      "url": "https://audius.co/NGHTMRE/nghtmre-street-remix-contest",
+      "platform": "Audius",
+      "genre": "Trap",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 27, 05:36 AM PHT",
+      "found_iso": "2026-12-27T05:36:00.032739+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/OxRxQag/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "bycrossdjmixedriddimuser_1798320960",
+      "title": "zeejaymwas cross dj user - Walk Out Riddim Mixed by zeejaymwas",
+      "url": "https://hearthis.at/zeejay-mwas-ke/walk-out-riddim-mixed-by-zeejaymwas",
+      "platform": "Hearthis",
+      "genre": "Dubstep",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 27, 05:36 AM PHT",
+      "found_iso": "2026-12-27T05:36:00.032739+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/zeejay-mwas-ke/walk-out-riddim-mixed-by-zeejaymwas/listen/?s=JOu",
+      "preview_checked": true
+    },
+    {
+      "id": "ajkid_1798320960",
+      "title": "105 9 FT AJ the kid",
+      "url": "https://hearthis.at/ashton-d/1059ftajthekid",
+      "platform": "Hearthis",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 27, 05:36 AM PHT",
+      "found_iso": "2026-12-27T05:36:00.032739+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/ashton-d/1059ftajthekid/listen/?s=2H1",
+      "preview_checked": true
+    },
+    {
+      "id": "impinester_1798320960",
+      "title": "Nester-B - Impi",
+      "url": "https://hearthis.at/xolani-isg/impi",
+      "platform": "Hearthis",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 27, 05:36 AM PHT",
+      "found_iso": "2026-12-27T05:36:00.032739+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/xolani-isg/impi/listen/?s=8vL",
+      "preview_checked": true
+    },
     {
       "id": "25cancioneschristmasedit_1798289066",
       "title": "LOS ESPANTAMORRAS 🎄​ (Christmas Edition) Mashup Pack FREE DOWNLOAD (+25 Canciones)",
@@ -14,7 +134,8 @@
       "found_at": "Dec 26, 08:44 PM PHT",
       "found_iso": "2026-12-26T20:44:26.612103+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/daniel-cadena-340576529/los-espantamorras-christmas"
+      "preview_url": "https://soundcloud.com/daniel-cadena-340576529/los-espantamorras-christmas",
+      "preview_checked": true
     },
     {
       "id": "202667anodedelfinlomashu_1798289066",
@@ -28,7 +149,8 @@
       "found_at": "Dec 26, 08:44 PM PHT",
       "found_iso": "2026-12-26T20:44:26.612103+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/ohmyremix-packs/mega-mashup-pack-fin-de-ano"
+      "preview_url": "https://soundcloud.com/ohmyremix-packs/mega-mashup-pack-fin-de-ano",
+      "preview_checked": true
     },
     {
       "id": "evilpacksytrus_1798289066",
@@ -42,7 +164,8 @@
       "found_at": "Dec 26, 08:44 PM PHT",
       "found_iso": "2026-12-26T20:44:26.612103+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/lazerbluemusic/evil-sytrus-free-dl"
+      "preview_url": "https://soundcloud.com/lazerbluemusic/evil-sytrus-free-dl",
+      "preview_checked": true
     },
     {
       "id": "flipimmigrantskeemuhsong_1798289066",
@@ -56,7 +179,8 @@
       "found_at": "Dec 26, 08:44 PM PHT",
       "found_iso": "2026-12-26T20:44:26.612103+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/skeemuh/immigrant-song-skeemuh-flip"
+      "preview_url": "https://soundcloud.com/skeemuh/immigrant-song-skeemuh-flip",
+      "preview_checked": true
     },
     {
       "id": "bycarolaeditmarcomoreosu_1798289066",
@@ -70,7 +194,8 @@
       "found_at": "Dec 26, 08:44 PM PHT",
       "found_iso": "2026-12-26T20:44:26.612103+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/sdnoise/raw-edit-supported-by-marco"
+      "preview_url": "https://soundcloud.com/sdnoise/raw-edit-supported-by-marco",
+      "preview_checked": true
     },
     {
       "id": "breaklastlimitplatform_1798262602",
