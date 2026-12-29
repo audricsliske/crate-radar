@@ -1,7 +1,22 @@
 {
-  "last_updated": "Dec 29, 10:48 PM PHT",
-  "total_tracks": 834,
+  "last_updated": "Dec 30, 07:19 AM PHT",
+  "total_tracks": 835,
   "tracks": [
+    {
+      "id": "brutalladillamusicquerap_1798586365",
+      "title": "Brutal Music rap - Brutal Music - Que ladilla",
+      "url": "https://hearthis.at/brutalmusicrap/brutal-music-que-ladilla-1798311686126-2026-12-26-1501",
+      "platform": "Hearthis",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 30, 07:19 AM PHT",
+      "found_iso": "2026-12-30T07:19:25.234003+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/brutalmusicrap/brutal-music-que-ladilla-1798311686126-2026-12-26-1501/listen/?s=CfJ",
+      "preview_checked": true
+    },
     {
       "id": "dalieditjenniemoon_1798555721",
       "title": "Dali (moon & JENNIE Edit)",
@@ -14,7 +29,8 @@
       "found_at": "Dec 29, 10:48 PM PHT",
       "found_iso": "2026-12-29T22:48:41.002091+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/jennisoepeno/dalimoonjennieedit"
+      "preview_url": "https://soundcloud.com/jennisoepeno/dalimoonjennieedit",
+      "preview_checked": true
     },
     {
       "id": "awarecitykewonixremixsel_1798555721",
@@ -28,7 +44,8 @@
       "found_at": "Dec 29, 10:48 PM PHT",
       "found_iso": "2026-12-29T22:48:41.002091+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/kewonix/self-aware"
+      "preview_url": "https://soundcloud.com/kewonix/self-aware",
+      "preview_checked": true
     },
     {
       "id": "editnewshockkothang_1798555721",
@@ -42,7 +59,8 @@
       "found_at": "Dec 29, 10:48 PM PHT",
       "found_iso": "2026-12-29T22:48:41.002091+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/dj-shockko/new-thang-shockko-edit"
+      "preview_url": "https://soundcloud.com/dj-shockko/new-thang-shockko-edit",
+      "preview_checked": true
     },
     {
       "id": "alexcupidoxxjusephlaluch_1798555721",
