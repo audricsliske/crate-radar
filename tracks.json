@@ -1,7 +1,67 @@
 {
-  "last_updated": "Dec 30, 09:56 PM PHT",
-  "total_tracks": 858,
+  "last_updated": "Dec 31, 07:43 AM PHT",
+  "total_tracks": 862,
   "tracks": [
+    {
+      "id": "afroboyzdrifthouseremixt_1798674218",
+      "title": "Teriyaki Boyz - TOKYO DRIFT (Afro Tribal House Remix) **FREE DOWNLOAD**",
+      "url": "https://soundcloud.com/djrenzoleonof/tokyodrift",
+      "platform": "SoundCloud",
+      "genre": "Afro House",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 31, 07:43 AM PHT",
+      "found_iso": "2026-12-31T07:43:38.125583+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/djrenzoleonof/tokyodrift",
+      "preview_checked": true
+    },
+    {
+      "id": "ballacryptunedomanifino_1798674218",
+      "title": "CRYPTUNE - Balla fino a domani",
+      "url": "https://audius.co/CRYPTUNE/balla-fino-a-domani",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 31, 07:43 AM PHT",
+      "found_iso": "2026-12-31T07:43:38.125583+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/ljyRGlO/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "afrobeatbrosghettokidsma_1798674218",
+      "title": "Afro Bros x Ghetto Kids - Squeezy Beat vs Tra Tra Tra (RAZTHA Mashup)",
+      "url": "https://audius.co/itsraztha/afro-bros-x-ghetto-kids-squeezy-beat-vs-tra-tra-tra-raztha-mashup",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": true,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Dec 31, 07:43 AM PHT",
+      "found_iso": "2026-12-31T07:43:38.125583+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/kjWQRK/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "andrewbodabrolynbusybyde_1798674218",
+      "title": "ONE BROLYN DEEJAY - Dj Brolyn Festive season By St.Andrew muzik ft Busy owa boda",
+      "url": "https://hearthis.at/one-brolyn/dj-brolyn-festive-season-by-standrew-muzik-ft-busy-owa-boda",
+      "platform": "Hearthis",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": true,
+      "found_at": "Dec 31, 07:43 AM PHT",
+      "found_iso": "2026-12-31T07:43:38.125583+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/one-brolyn/dj-brolyn-festive-season-by-standrew-muzik-ft-busy-owa-boda/listen/?s=4JZ",
+      "preview_checked": true
+    },
     {
       "id": "4dandoeditsguerramashupm_1798638960",
       "title": "DANDO GUERRA VOL 4 / FREE MASHUP PACK - Mashups, Edits, Remixes .",
@@ -14,7 +74,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/nicoguerradj/dando-guerra-vol-4-free-1"
+      "preview_url": "https://soundcloud.com/nicoguerradj/dando-guerra-vol-4-free-1",
+      "preview_checked": true
     },
     {
       "id": "dubzgoatnocturnalremixta_1798638960",
@@ -28,7 +89,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/musicbywolfie/vktm-x-tape-b-nocturnal-wolfie"
+      "preview_url": "https://soundcloud.com/musicbywolfie/vktm-x-tape-b-nocturnal-wolfie",
+      "preview_checked": true
     },
     {
       "id": "aboutcharleseditflowfath_1798638960",
@@ -42,7 +104,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/sersarecords/sidney-charles-talk-about-jack"
+      "preview_url": "https://soundcloud.com/sersarecords/sidney-charles-talk-about-jack",
+      "preview_checked": true
     },
     {
       "id": "driveh33thugelletmeremix_1798638960",
@@ -56,7 +119,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/h33t_official/hugel-x-sega-let-me-drive-h33t"
+      "preview_url": "https://soundcloud.com/h33t_official/hugel-x-sega-let-me-drive-h33t",
+      "preview_checked": true
     },
     {
       "id": "bodyeditgoodymoveukyour_1798638960",
@@ -70,7 +134,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/officialgoody/move-your-body-goody-uk-edit-1"
+      "preview_url": "https://soundcloud.com/officialgoody/move-your-body-goody-uk-edit-1",
+      "preview_checked": true
     },
     {
       "id": "bakerbonedowneditelizajo_1798638960",
@@ -84,7 +149,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/zavtmusic/zavt-loeoek-to-the-bone"
+      "preview_url": "https://soundcloud.com/zavtmusic/zavt-loeoek-to-the-bone",
+      "preview_checked": true
     },
     {
       "id": "darlindespotdreyjoeymurp_1798638960",
@@ -98,7 +164,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/user-493999302/tom-zanetti-darlin-joey-murphy-drey-despot"
+      "preview_url": "https://soundcloud.com/user-493999302/tom-zanetti-darlin-joey-murphy-drey-despot",
+      "preview_checked": true
     },
     {
       "id": "desireeditsamuelescelfo_1798638960",
@@ -112,7 +179,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/samuele-scelfo/chris-stassy-desire-samuele"
+      "preview_url": "https://soundcloud.com/samuele-scelfo/chris-stassy-desire-samuele",
+      "preview_checked": true
     },
     {
       "id": "apchampseditfaragagamohi_1798638960",
@@ -126,7 +194,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/hidden-champs/asap-rocky-lpfj2-hidden-champs"
+      "preview_url": "https://soundcloud.com/hidden-champs/asap-rocky-lpfj2-hidden-champs",
+      "preview_checked": true
     },
     {
       "id": "beatterfoxelaremixsupers_1798638960",
@@ -140,7 +209,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/foxela/superstar"
+      "preview_url": "https://soundcloud.com/foxela/superstar",
+      "preview_checked": true
     },
     {
       "id": "brokenedithiwelarkslove_1798638960",
@@ -154,7 +224,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/cruzinrecs/hiwe-larks-broken-love"
+      "preview_url": "https://soundcloud.com/cruzinrecs/hiwe-larks-broken-love",
+      "preview_checked": true
     },
     {
       "id": "augustbarcebycapriaticar_1798638960",
@@ -168,7 +239,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/barcearchive/pawsa-worldwide-barce-us-1"
+      "preview_url": "https://soundcloud.com/barcearchive/pawsa-worldwide-barce-us-1",
+      "preview_checked": true
     },
     {
       "id": "adrielarduinoaroundhazen_1798638960",
@@ -182,7 +254,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/adri-arduino/noir-haze-around-solomun-remix"
+      "preview_url": "https://soundcloud.com/adri-arduino/noir-haze-around-solomun-remix",
+      "preview_checked": true
     },
     {
       "id": "bassjackerscomingfavorit_1798638960",
@@ -196,7 +269,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/lespaysbassradio/coming-home-vs-favorite-game-bassjackers-remix-2"
+      "preview_url": "https://soundcloud.com/lespaysbassradio/coming-home-vs-favorite-game-bassjackers-remix-2",
+      "preview_checked": true
     },
     {
       "id": "addictedkrtklarrylatenig_1798638960",
@@ -210,7 +284,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/krtk-310506343/larry-latenight-addicted-krtk"
+      "preview_url": "https://soundcloud.com/krtk-310506343/larry-latenight-addicted-krtk",
+      "preview_checked": true
     },
     {
       "id": "butterflydaltonediteffec_1798638960",
@@ -224,7 +299,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/dalton_twotone/butterfly-effect-travis-scott"
+      "preview_url": "https://soundcloud.com/dalton_twotone/butterfly-effect-travis-scott",
+      "preview_checked": true
     },
     {
       "id": "edithorsesudakovwhite_1798638960",
@@ -238,7 +314,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/sudakovmusic/white-horse-extended"
+      "preview_url": "https://soundcloud.com/sudakovmusic/white-horse-extended",
+      "preview_checked": true
     },
     {
       "id": "denerofeelingmknightcraw_1798638960",
@@ -252,7 +329,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/deneroofficial/nightcrawlers-mk-push-the"
+      "preview_url": "https://soundcloud.com/deneroofficial/nightcrawlers-mk-push-the",
+      "preview_checked": true
     },
     {
       "id": "askchakichromeoeditfancy_1798638960",
@@ -266,7 +344,8 @@
       "found_at": "Dec 30, 09:56 PM PHT",
       "found_iso": "2026-12-30T21:56:00.304582+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/weareoffgrid/chromeo-fancy-footwork-as-k"
+      "preview_url": "https://soundcloud.com/weareoffgrid/chromeo-fancy-footwork-as-k",
+      "preview_checked": true
     },
     {
       "id": "cryptunelenachzara_1798609590",
