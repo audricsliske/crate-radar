@@ -1,7 +1,52 @@
 {
-  "last_updated": "Dec 31, 10:10 PM PHT",
-  "total_tracks": 870,
+  "last_updated": "Jan 01, 07:20 AM PHT",
+  "total_tracks": 873,
   "tracks": [
+    {
+      "id": "akthesaviormhmm_1798759215",
+      "title": "AKTHESAVIOR - Mhmm",
+      "url": "https://audius.co/akthesavior/mhmm",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Jan 01, 07:20 AM PHT",
+      "found_iso": "2027-01-01T07:20:15.084484+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/8E8R83J/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "balenciagabrainiacsczard_1798759215",
+      "title": "DE BRAINIACS - Balenciaga ft Mr Czar",
+      "url": "https://audius.co/nomusicbad/balenciaga-ft-mr-czar",
+      "platform": "Audius",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Jan 01, 07:20 AM PHT",
+      "found_iso": "2027-01-01T07:20:15.084484+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://api.audius.co/v1/tracks/aByoZvg/stream?app_name=CrateRadar",
+      "preview_checked": true
+    },
+    {
+      "id": "adapablackoutprotocolrea_1798759215",
+      "title": "Adapa Realm & Zemani ZMI - Blackout Protocol (Clean)",
+      "url": "https://hearthis.at/adapa-realm/adapa-realm-zemani-zmi-blackout-protocol-clean",
+      "platform": "Hearthis",
+      "genre": "Dancehall",
+      "is_edit": false,
+      "is_duplicate": false,
+      "downloadable": false,
+      "found_at": "Jan 01, 07:20 AM PHT",
+      "found_iso": "2027-01-01T07:20:15.084484+08:00",
+      "preview_type": "audio",
+      "preview_url": "https://hearthis.app/adapa-realm/adapa-realm-zemani-zmi-blackout-protocol-clean/listen/?s=NBp",
+      "preview_checked": true
+    },
     {
       "id": "deaddidghostgohoneypapaj_1798726259",
       "title": "Zeds Dead - Where did that go ( PapaJay x Ghost Honey Remix )",
@@ -14,7 +59,8 @@
       "found_at": "Dec 31, 10:10 PM PHT",
       "found_iso": "2026-12-31T22:10:59.512718+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/papajay7/wherediddatgo"
+      "preview_url": "https://soundcloud.com/papajay7/wherediddatgo",
+      "preview_checked": true
     },
     {
       "id": "forget_1798726259",
@@ -28,7 +74,8 @@
       "found_at": "Dec 31, 10:10 PM PHT",
       "found_iso": "2026-12-31T22:10:59.512718+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/lushreds/forget"
+      "preview_url": "https://soundcloud.com/lushreds/forget",
+      "preview_checked": true
     },
     {
       "id": "editmashupmidnightpackwe_1798726259",
@@ -42,7 +89,8 @@
       "found_at": "Dec 31, 10:10 PM PHT",
       "found_iso": "2026-12-31T22:10:59.512718+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/mike-shinoda-3/midnight-weapons-mashup-edit"
+      "preview_url": "https://soundcloud.com/mike-shinoda-3/midnight-weapons-mashup-edit",
+      "preview_checked": true
     },
     {
       "id": "busyfelixgetpaulremixrey_1798726259",
@@ -56,7 +104,8 @@
       "found_at": "Dec 31, 10:10 PM PHT",
       "found_iso": "2026-12-31T22:10:59.512718+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/f-reyy/sean-paul-get-busy-felix-rey"
+      "preview_url": "https://soundcloud.com/f-reyy/sean-paul-get-busy-felix-rey",
+      "preview_checked": true
     },
     {
       "id": "alrightcorazonesteban_1798726259",
