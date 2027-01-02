@@ -21,8 +21,7 @@
       --purple: #b388ff;
       --amber: #ffab00;
       --sc-orange: #ff6e40;
-      --audius-pink: #e040fb;
-      --hearthis-teal: #1de9b6;
+      --pink: #ff5ca8;
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     body {
@@ -135,10 +134,12 @@
     }
     .search-row {
       display: flex;
-      gap: 8px;
+      gap: 6px;
+      flex-wrap: wrap;
     }
     input[type="search"], input[type="password"] {
       flex: 1;
+      min-width: 170px;
       background: var(--card);
       border: 1px solid var(--border);
       color: var(--text);
@@ -155,8 +156,8 @@
       border: 1px solid var(--border);
       color: var(--muted);
       border-radius: 10px;
-      padding: 0 11px;
-      font-size: 0.78rem;
+      padding: 8px 10px;
+      font-size: 0.76rem;
       font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
@@ -168,6 +169,11 @@
     .toggle-btn.active-cyan {
       border-color: var(--cyan);
       color: var(--cyan);
+    }
+    .toggle-btn.active-lime {
+      border-color: var(--lime);
+      color: var(--lime);
+      background: rgba(163, 255, 18, 0.1);
     }
     .pills {
       display: flex;
@@ -193,6 +199,15 @@
       color: #05070a;
       border-color: var(--cyan);
     }
+    .pill.pill-hot {
+      border-color: rgba(255, 92, 168, 0.45);
+      color: var(--pink);
+    }
+    .pill.pill-hot.active {
+      background: var(--pink);
+      border-color: var(--pink);
+      color: #05070a;
+    }
     main {
       max-width: 760px;
       margin: 14px auto 0;
@@ -210,9 +225,7 @@
       flex-direction: column;
       gap: 10px;
     }
-    .dig-drawer.open {
-      display: flex;
-    }
+    .dig-drawer.open { display: flex; }
     .dig-drawer-top {
       display: flex;
       align-items: center;
@@ -288,6 +301,23 @@
       gap: 8px;
       flex-wrap: wrap;
     }
+    .summary-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .sort-select {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 7px;
+      padding: 3px 7px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      outline: none;
+      cursor: pointer;
+    }
     .synced-group {
       display: inline-flex;
       align-items: center;
@@ -347,10 +377,10 @@
     .badge-hypeddit { background: rgba(0, 229, 255, 0.14); color: var(--cyan); }
     .badge-droploud { background: rgba(179, 136, 255, 0.16); color: var(--purple); }
     .badge-soundcloud { background: rgba(255, 110, 64, 0.16); color: var(--sc-orange); }
-    .badge-audius { background: rgba(224, 64, 251, 0.16); color: var(--audius-pink); }
-    .badge-hearthis { background: rgba(29, 233, 182, 0.16); color: var(--hearthis-teal); }
     .badge-genre { background: rgba(255, 255, 255, 0.07); color: var(--text); }
-    .badge-edit { background: rgba(163, 255, 18, 0.15); color: var(--lime); }
+    .badge-rank { background: rgba(255, 92, 168, 0.18); color: var(--pink); }
+    .badge-new { background: rgba(163, 255, 18, 0.18); color: var(--lime); }
+    .badge-edit { background: rgba(0, 229, 255, 0.1); color: #8beeff; }
     .badge-duplicate {
       background: rgba(255, 171, 0, 0.18);
       color: var(--amber);
@@ -363,9 +393,7 @@
       line-height: 1.35;
       word-break: break-word;
     }
-    .card.is-duplicate .track-title {
-      color: #c7d0e0;
-    }
+    .card.is-duplicate .track-title { color: #c7d0e0; }
     .player-box {
       background: #0d1017;
       border: 1px solid var(--border);
@@ -419,9 +447,7 @@
       gap: 7px;
     }
     @media (max-width: 480px) {
-      .actions {
-        grid-template-columns: 1fr 1fr;
-      }
+      .actions { grid-template-columns: 1fr 1fr; }
     }
     .btn {
       border: 1px solid var(--border);
@@ -494,23 +520,26 @@
 
     <div class="controls">
       <div class="search-row">
-        <input type="search" id="searchInput" placeholder="Search artist, dancehall, flip, edit..." />
+        <input type="search" id="searchInput" placeholder="Search R&B, hip-hop, artist, flip, top 100..." />
+        <button class="toggle-btn" id="toggleNewOnlyBtn">New Only</button>
         <button class="toggle-btn" id="toggleDupesBtn">Hide Dupes (0)</button>
         <button class="toggle-btn" id="toggleHiddenBtn">Done (0)</button>
       </div>
       <div class="pills" id="filterPills">
         <button class="pill active" data-filter="ALL">All</button>
+        <button class="pill pill-hot" data-filter="TOP100">Top 100</button>
+        <button class="pill pill-hot" data-filter="NEW_RELEASES">New Releases</button>
+        <button class="pill" data-filter="R&B">R&amp;B</button>
+        <button class="pill" data-filter="Hip-Hop">Hip-Hop</button>
         <button class="pill" data-filter="Dancehall">Dancehall</button>
         <button class="pill" data-filter="Dubstep">Dubstep</button>
         <button class="pill" data-filter="Trap">Trap</button>
         <button class="pill" data-filter="Afro House">Afro House</button>
         <button class="pill" data-filter="EDITS">Flips &amp; Edits</button>
         <button class="pill" data-filter="DUPLICATES">Duplicates</button>
-        <button class="pill" data-filter="SoundCloud">SoundCloud</button>
         <button class="pill" data-filter="Hypeddit">Hypeddit</button>
         <button class="pill" data-filter="Droploud">Droploud</button>
-        <button class="pill" data-filter="Audius">Audius</button>
-        <button class="pill" data-filter="Hearthis">Hearthis</button>
+        <button class="pill" data-filter="SoundCloud">SoundCloud</button>
       </div>
     </div>
   </header>
@@ -526,7 +555,7 @@
         <button class="close-drawer" id="closeDigDrawerBtn" title="Close">✕</button>
       </div>
       <div class="dig-status" id="digStatusText">
-        Feed refreshed. Click <b>⚡ Pull Fresh Drops Now</b> to run a live scrape or <b>🎲 Shuffle Crate</b> to dig deeper into unplayed tracks.
+        Feed refreshed. Click <b>⚡ Pull Fresh Drops Now</b> to scrape R&amp;B, Hip-Hop, Dancehall, Bass, Top 100 &amp; New Releases from Hypeddit, Droploud &amp; SoundCloud.
       </div>
       <div class="token-row" id="tokenSetupRow" style="display:none;">
         <input type="password" id="ghTokenInput" placeholder="Paste GitHub Fine-Grained Token (Actions: Read & Write)" />
@@ -536,7 +565,14 @@
     </div>
 
     <div class="summary-bar">
-      <span id="countLabel">0 tracks</span>
+      <div class="summary-left">
+        <span id="countLabel">0 tracks</span>
+        <select class="sort-select" id="sortSelect" title="Sort order">
+          <option value="found">Sort: Latest Scan</option>
+          <option value="released">Sort: Newly Released</option>
+          <option value="rank">Sort: Chart Rank (#1–100)</option>
+        </select>
+      </div>
       <button class="re-download-link" id="downloadOwnedBtn">Save owned_tracks.json for GitHub</button>
       <span class="synced-group">
         <span id="ownedLabel">0 synced</span>
@@ -554,8 +590,10 @@
     const REPO_NAME = "crate-radar";
     const WORKFLOW_FILE = "scan.yml";
 
-    const GENRE_FILTERS = new Set(["Dancehall", "Dubstep", "Trap", "Afro House"]);
-    const PLATFORM_FILTERS = new Set(["SoundCloud", "Hypeddit", "Droploud", "Audius", "Hearthis"]);
+    const REMOVED_PLATFORMS = new Set(["audius", "hearthis"]);
+    const REMOVED_DOMAINS = ["audius.co", "hearthis.at"];
+    const GENRE_FILTERS = new Set(["R&B", "Hip-Hop", "Dancehall", "Dubstep", "Trap", "Afro House"]);
+    const PLATFORM_FILTERS = new Set(["SoundCloud", "Hypeddit", "Droploud"]);
 
     const AUDIO_EXT_RE = /\.(mp3|wav|flac|aiff|aif|m4a|aac|ogg|alac|wma)$/i;
     const LEADING_META_RE = /^(?:\d{1,3}(?:\s*bpm)?|\d{1,2}[abm])[\s._-]+/i;
@@ -565,12 +603,12 @@
       "short", "club", "instrumental", "acapella", "free", "download", "dl",
       "320", "320kbps", "kbps", "master", "mastered", "hq", "explicit",
       "feat", "ft", "featuring", "vs", "and", "the", "a", "an", "of", "in", "on",
-      "out", "now", "hypeddit", "droploud", "soundcloud", "sc", "audius", "hearthis",
-      "bpm", "official", "audio", "video", "premiere", "release", "version", "ver"
+      "out", "now", "hypeddit", "droploud", "soundcloud", "sc", "bpm",
+      "official", "audio", "video", "premiere", "release", "version", "ver"
     ]);
 
     const REMIX_MODIFIERS = new Set([
-      "flip", "bootleg", "vip", "remix", "rework", "mashup", "refix", "redrum"
+      "flip", "bootleg", "vip", "remix", "rework", "mashup", "refix", "redrum", "blend"
     ]);
 
     let allTracks = [];
@@ -579,14 +617,27 @@
     let localOwnedTitles = [];
     let combinedOwnedProfiles = [];
     let activeFilter = "ALL";
+    let sortMode = "found";
+    let newOnly = false;
     let showDone = false;
     let hideDuplicates = false;
     let playingTrackKey = null;
     let latestOwnedPayload = null;
     let pollTimer = null;
 
+    function isAllowedTrack(track) {
+      const plat = (track.platform || "").toLowerCase();
+      if (REMOVED_PLATFORMS.has(plat)) return false;
+      if (track.downloadable === false) return false;
+      for (const field of ["url", "download_url", "preview_url"]) {
+        const val = (track[field] || "").toLowerCase();
+        if (REMOVED_DOMAINS.some(d => val.includes(d))) return false;
+      }
+      return true;
+    }
+
     function foldAscii(text) {
-      return (text || "").normalize("NFD").replace(/[̀-ͯ]/g, "");
+      return (text || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     }
 
     function tokenizeTitle(text) {
@@ -597,9 +648,9 @@
         if (nxt === s) break;
         s = nxt;
       }
-      s = s.replace(/(radio|short)\s+edit/gi, " ");
-      s = s.replace(/\d{1,2}[abm]/gi, " ");
-      s = s.replace(/\d{2,3}\s*bpm/gi, " ");
+      s = s.replace(/\b(radio|short)\s+edit\b/gi, " ");
+      s = s.replace(/\b\d{1,2}[abm]\b/gi, " ");
+      s = s.replace(/\b\d{2,3}\s*bpm\b/gi, " ");
       s = s.toLowerCase().replace(/&/g, " ");
 
       const rawTokens = s.match(/[a-z0-9]+/g) || [];
@@ -723,8 +774,6 @@
       const p = (platform || "").toLowerCase();
       if (p === "droploud") return "badge-droploud";
       if (p === "soundcloud") return "badge-soundcloud";
-      if (p === "audius") return "badge-audius";
-      if (p === "hearthis") return "badge-hearthis";
       return "badge-hypeddit";
     }
 
@@ -732,6 +781,7 @@
       const encodedTitle = encodeURIComponent(track.title);
       const scSearch = `https://soundcloud.com/search/sounds?q=${encodedTitle}`;
       const ytSearch = `https://www.youtube.com/results?search_query=${encodedTitle}`;
+      const dlHref = track.download_url || track.url;
 
       if (track.preview_type === "soundcloud" && track.preview_url) {
         const widgetSrc =
@@ -759,7 +809,7 @@
             <div class="fallback-links">
               <a class="mini-link" href="${scSearch}" target="_blank" rel="noopener noreferrer">SoundCloud &nearr;</a>
               <a class="mini-link" href="${ytSearch}" target="_blank" rel="noopener noreferrer">YouTube &nearr;</a>
-              <a class="mini-link" href="${track.url}" target="_blank" rel="noopener noreferrer">Gate Player &nearr;</a>
+              <a class="mini-link" href="${dlHref}" target="_blank" rel="noopener noreferrer">Gate Player &nearr;</a>
             </div>
           </div>
         </div>`;
@@ -802,7 +852,7 @@
           fetch("./owned_tracks.json?v=" + Date.now(), { cache: "no-store" }).catch(() => null)
         ]);
         const data = await tracksRes.json();
-        allTracks = data.tracks || [];
+        allTracks = (data.tracks || []).filter(isAllowedTrack);
         document.getElementById("lastUpdated").textContent = data.last_updated || "Ready";
 
         if (ownedRes && ownedRes.ok) {
@@ -813,7 +863,7 @@
         rebuildOwnedProfiles();
         render();
         const diff = allTracks.length - prevCount;
-        return diff > 0 ? `+${diff} new tracks loaded!` : `Feed up to date (${allTracks.length} tracks in crate).`;
+        return diff > 0 ? `+${diff} new tracks loaded!` : `Feed up to date (${allTracks.length} downloadable tracks in crate).`;
       } catch (err) {
         document.getElementById("lastUpdated").textContent = "Waiting for first scan";
         return "Could not fetch feed yet.";
@@ -826,7 +876,7 @@
       const statusEl = document.getElementById("digStatusText");
       const digBtn = document.getElementById("digMoreBtn");
       digBtn.classList.add("spinning");
-      statusEl.innerHTML = "Triggering live scrape across Hypeddit, Droploud, SoundCloud, Audius &amp; Hearthis...";
+      statusEl.innerHTML = "Triggering live scrape (R&amp;B, Hip-Hop, Dancehall, Bass, Top 100 &amp; New Releases across Hypeddit, Droploud &amp; SoundCloud)...";
 
       try {
         const res = await fetch(
@@ -851,11 +901,9 @@
           return;
         }
 
-        if (!res.ok) {
-          throw new Error("HTTP " + res.status);
-        }
+        if (!res.ok) throw new Error("HTTP " + res.status);
 
-        statusEl.innerHTML = "<strong>Scan started!</strong> Digging Dancehall, Dubstep, Trap &amp; Afro House (~45s) — auto-refreshing when done...";
+        statusEl.innerHTML = "<strong>Scan started!</strong> Digging verified free downloads &amp; Top 100 charts (~60–90s)...";
         let attempts = 0;
         if (pollTimer) clearInterval(pollTimer);
 
@@ -891,7 +939,7 @@
             }
           } catch {}
 
-          if (attempts >= 28) {
+          if (attempts >= 40) {
             clearInterval(pollTimer);
             digBtn.classList.remove("spinning");
             const msg = await fetchLatestFeed();
@@ -909,7 +957,7 @@
       drawer.classList.add("open");
       const msg = await fetchLatestFeed();
       document.getElementById("digStatusText").innerHTML =
-        `${msg} Click <b>⚡ Pull Fresh Drops Now</b> to scrape new releases or <b>🎲 Shuffle Crate</b> to dig deeper.`;
+        `${msg} Click <b>⚡ Pull Fresh Drops Now</b> to scrape R&amp;B, Hip-Hop, Top 100 &amp; New Releases or <b>🎲 Shuffle Crate</b> to dig deeper.`;
     });
 
     document.getElementById("closeDigDrawerBtn").addEventListener("click", () => {
@@ -1036,6 +1084,33 @@
       render();
     });
 
+    function sortTracks(list) {
+      if (shuffledOrder) return list;
+      const copy = [...list];
+      if (sortMode === "rank") {
+        copy.sort((a, b) => {
+          const ra = (typeof a.chart_rank === "number") ? a.chart_rank : 999;
+          const rb = (typeof b.chart_rank === "number") ? b.chart_rank : 999;
+          if (ra !== rb) return ra - rb;
+          if (Boolean(b.is_new_release) !== Boolean(a.is_new_release)) {
+            return b.is_new_release ? 1 : -1;
+          }
+          return (b.release_date || "").localeCompare(a.release_date || "");
+        });
+      } else if (sortMode === "released") {
+        copy.sort((a, b) => {
+          const da = a.release_date || "";
+          const db = b.release_date || "";
+          if (da !== db) return db.localeCompare(da);
+          if (Boolean(b.is_new_release) !== Boolean(a.is_new_release)) {
+            return b.is_new_release ? 1 : -1;
+          }
+          return (a.chart_rank || 999) - (b.chart_rank || 999);
+        });
+      }
+      return copy;
+    }
+
     function render() {
       const feed = document.getElementById("feed");
       const query = document.getElementById("searchInput").value.trim().toLowerCase();
@@ -1043,6 +1118,9 @@
       const sourceList = shuffledOrder || allTracks;
 
       const totalDupesInFeed = sourceList.filter(t => isDuplicateTrack(t)).length;
+
+      const newOnlyBtn = document.getElementById("toggleNewOnlyBtn");
+      newOnlyBtn.classList.toggle("active-lime", newOnly);
 
       const dupesBtn = document.getElementById("toggleDupesBtn");
       dupesBtn.textContent = (hideDuplicates ? "Show Dupes (" : "Hide Dupes (") + totalDupesInFeed + ")";
@@ -1052,11 +1130,10 @@
       hiddenBtn.textContent = (showDone ? "Hide Done (" : "Done (") + doneSet.size + ")";
       hiddenBtn.classList.toggle("active-cyan", showDone);
 
-      document.getElementById("ownedLabel").textContent =
-        `${combinedOwnedProfiles.length} synced`;
+      document.getElementById("ownedLabel").textContent = `${combinedOwnedProfiles.length} synced`;
       document.getElementById("resetSyncBtn").classList.toggle("visible", localOwnedTitles.length > 0);
 
-      const filtered = sourceList.filter(t => {
+      let filtered = sourceList.filter(t => {
         const isDupe = isDuplicateTrack(t);
         if (hideDuplicates && isDupe && activeFilter !== "DUPLICATES") return false;
 
@@ -1064,17 +1141,22 @@
         const isDone = doneSet.has(key);
         if (!showDone && isDone) return false;
 
+        if (newOnly && !t.is_new_release) return false;
+        if (activeFilter === "TOP100" && !t.is_top100 && typeof t.chart_rank !== "number") return false;
+        if (activeFilter === "NEW_RELEASES" && !t.is_new_release) return false;
         if (activeFilter === "DUPLICATES" && !isDupe) return false;
         if (activeFilter === "EDITS" && !t.is_edit) return false;
         if (GENRE_FILTERS.has(activeFilter) && t.genre !== activeFilter) return false;
         if (PLATFORM_FILTERS.has(activeFilter) && t.platform !== activeFilter) return false;
 
         if (query) {
-          const hay = `${t.title} ${t.genre} ${t.platform} ${isDupe ? "duplicate" : ""}`.toLowerCase();
+          const hay = `${t.title} ${t.genre} ${t.platform} ${t.is_top100 ? "top 100" : ""} ${t.is_new_release ? "new release" : ""} ${isDupe ? "duplicate" : ""}`.toLowerCase();
           if (!hay.includes(query)) return false;
         }
         return true;
       });
+
+      filtered = sortTracks(filtered);
 
       document.getElementById("countLabel").textContent =
         `${filtered.length} track${filtered.length === 1 ? "" : "s"}` + (shuffledOrder ? " (shuffled)" : "");
@@ -1083,7 +1165,7 @@
         feed.innerHTML = `
           <div class="empty">
             <strong>No tracks in this view</strong>
-            Try switching filters or click <b>↻ Dig More</b> → <b>⚡ Pull Fresh Drops Now</b> to scrape fresh tracks.
+            Try turning off filters or click <b>↻ Dig More</b> → <b>⚡ Pull Fresh Drops Now</b> to pull the latest R&amp;B, Hip-Hop, Top 100 &amp; New Releases.
           </div>`;
         return;
       }
@@ -1103,17 +1185,21 @@
           (isDone ? " is-hidden" : "");
 
         const platClass = getPlatformBadgeClass(track.platform);
+        const dlHref = track.download_url || track.url;
         const openLabel = (track.platform === "Hypeddit" || track.platform === "Droploud")
           ? "Open Gate &nearr;"
-          : "Open Track &nearr;";
+          : "Free DL &nearr;";
+        const dateText = track.release_label || track.found_at || "";
 
         card.innerHTML = `
           <div class="meta">
+            ${typeof track.chart_rank === "number" ? `<span class="badge badge-rank">#${String(track.chart_rank).padStart(2, "0")}</span>` : ""}
             <span class="badge ${platClass}">${track.platform}</span>
             <span class="badge badge-genre">${track.genre}</span>
+            ${track.is_new_release ? '<span class="badge badge-new">New</span>' : ""}
             ${track.is_edit ? '<span class="badge badge-edit">Flip / Edit</span>' : ""}
             ${isDupe ? '<span class="badge badge-duplicate">Duplicate</span>' : ""}
-            <span class="time">${track.found_at || ""}</span>
+            <span class="time">${dateText}</span>
           </div>
           <div class="track-title"></div>
           ${isPlaying ? buildPlayerHTML(track) : ""}
@@ -1127,17 +1213,11 @@
 
         card.querySelector(".track-title").textContent = track.title;
 
-        const listenBtn = card.querySelector(".btn-listen");
-        listenBtn.onclick = () => togglePlay(key);
-
+        card.querySelector(".btn-listen").onclick = () => togglePlay(key);
         const copyBtn = card.querySelector(".btn-copy");
         copyBtn.onclick = () => copyText(track.title, copyBtn);
-
-        const openLink = card.querySelector(".btn-open");
-        openLink.href = track.url;
-
-        const doneBtn = card.querySelector(".btn-done");
-        doneBtn.onclick = () => toggleDone(key);
+        card.querySelector(".btn-open").href = dlHref;
+        card.querySelector(".btn-done").onclick = () => toggleDone(key);
 
         feed.appendChild(card);
       });
@@ -1152,10 +1232,28 @@
       const shuffleBtn = document.getElementById("shuffleCrateBtn");
       shuffleBtn.classList.remove("active-shuffle");
       shuffleBtn.textContent = "🎲 Shuffle Crate";
+
+      if (activeFilter === "TOP100") {
+        sortMode = "rank";
+        document.getElementById("sortSelect").value = "rank";
+      } else if (activeFilter === "NEW_RELEASES") {
+        sortMode = "released";
+        document.getElementById("sortSelect").value = "released";
+      }
+      render();
+    });
+
+    document.getElementById("sortSelect").addEventListener("change", e => {
+      sortMode = e.target.value;
+      shuffledOrder = null;
       render();
     });
 
     document.getElementById("searchInput").addEventListener("input", render);
+    document.getElementById("toggleNewOnlyBtn").addEventListener("click", () => {
+      newOnly = !newOnly;
+      render();
+    });
     document.getElementById("toggleDupesBtn").addEventListener("click", () => {
       hideDuplicates = !hideDuplicates;
       render();
