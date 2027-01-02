@@ -1,7 +1,77 @@
 {
-  "last_updated": "Jan 02, 05:36 PM PHT",
-  "total_tracks": 401,
+  "last_updated": "Jan 02, 09:21 PM PHT",
+  "total_tracks": 405,
   "tracks": [
+    {
+      "id": "dedecemberkidfrikitonala_1798896108",
+      "title": "LA MAMA DE LA FRIKITONA (Decemberkid Trap Tool)",
+      "url": "https://droploud.com/track/a4e693aa-3964-4544-a102-a08097f098f1",
+      "download_url": "https://droploud.com/track/a4e693aa-3964-4544-a102-a08097f098f1",
+      "platform": "Droploud",
+      "genre": "Trap",
+      "is_edit": false,
+      "is_duplicate": false,
+      "is_top100": true,
+      "is_new_release": false,
+      "downloadable": true,
+      "found_at": "Jan 02, 09:21 PM PHT",
+      "found_iso": "2027-01-02T21:21:48.331056+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/decemberkid/lamamadelafrikitona"
+    },
+    {
+      "id": "djeditgangnamstyleterix_1798896108",
+      "title": "Gangnam Style (DJ TERIX EDIT)",
+      "url": "https://droploud.com/track/b1061b88-bd8e-4eff-b437-0cb3f0eb4a79",
+      "download_url": "https://droploud.com/track/b1061b88-bd8e-4eff-b437-0cb3f0eb4a79",
+      "platform": "Droploud",
+      "genre": "Trap",
+      "is_edit": true,
+      "is_duplicate": false,
+      "is_top100": true,
+      "is_new_release": false,
+      "downloadable": true,
+      "found_at": "Jan 02, 09:21 PM PHT",
+      "found_iso": "2027-01-02T21:21:48.331056+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/mike-terix/gangnam-style-dj-terix-edit"
+    },
+    {
+      "id": "buycallkhelmashupmicrb2_1798896108",
+      "title": "Call The Mic Khel (RB2 Mashup)(Buy=Free Download)",
+      "url": "https://soundcloud.com/rbtwo/call-the-mic-khel-rb2-mashup",
+      "download_url": "https://hypeddit.com/obv8hu",
+      "platform": "SoundCloud",
+      "genre": "R&B",
+      "is_edit": true,
+      "is_duplicate": false,
+      "is_top100": false,
+      "is_new_release": false,
+      "downloadable": true,
+      "found_at": "Jan 02, 09:21 PM PHT",
+      "found_iso": "2027-01-02T21:21:48.331056+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/rbtwo/call-the-mic-khel-rb2-mashup",
+      "preview_checked": true
+    },
+    {
+      "id": "eternalfliphiphopjazzpea_1798896108",
+      "title": "Eternal Peace (Sampled HipHop Instrumental) Soul, Jazz, Smooth, Sample Flip, Free Download",
+      "url": "https://soundcloud.com/lupinthebeatsmith/eternal-peace-sampled-hiphop",
+      "download_url": "https://soundcloud.com/lupinthebeatsmith/eternal-peace-sampled-hiphop",
+      "platform": "SoundCloud",
+      "genre": "Hip-Hop",
+      "is_edit": true,
+      "is_duplicate": false,
+      "is_top100": false,
+      "is_new_release": false,
+      "downloadable": true,
+      "found_at": "Jan 02, 09:21 PM PHT",
+      "found_iso": "2027-01-02T21:21:48.331056+08:00",
+      "preview_type": "soundcloud",
+      "preview_url": "https://soundcloud.com/lupinthebeatsmith/eternal-peace-sampled-hiphop",
+      "preview_checked": true
+    },
     {
       "id": "editnokiarichievogueword_1798882591",
       "title": "VOGUE X NOKIA (RICHIE Wordplay Edit)",
@@ -17,7 +87,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/richardchurch/vogue-x-nokia-richie-wordplay"
+      "preview_url": "https://soundcloud.com/richardchurch/vogue-x-nokia-richie-wordplay",
+      "preview_checked": true
     },
     {
       "id": "bassbiebereditjunjustinl_1798882591",
@@ -34,7 +105,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/jun-arnaiz/justin-bieber-somebody-to-love-jun-miami-bass-edit"
+      "preview_url": "https://soundcloud.com/jun-arnaiz/justin-bieber-somebody-to-love-jun-miami-bass-edit",
+      "preview_checked": true
     },
     {
       "id": "2beatbeautyblendmuchrich_1798882591",
@@ -51,7 +123,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/richardchurch/beauty-and-a-beat-x-2-much-richie-blend"
+      "preview_url": "https://soundcloud.com/richardchurch/beauty-and-a-beat-x-2-much-richie-blend",
+      "preview_checked": true
     },
     {
       "id": "annyeonghaseyodnatonrakk_1798882591",
@@ -68,7 +141,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/kittipat-pinduang/dna-x-annyeonghaseyo-tonrakk"
+      "preview_url": "https://soundcloud.com/kittipat-pinduang/dna-x-annyeonghaseyo-tonrakk",
+      "preview_checked": true
     },
     {
       "id": "beenedithavejeansmonowhe_1798882591",
@@ -85,7 +159,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/officialmonomusic/where-have-you-been-mono-jeans"
+      "preview_url": "https://soundcloud.com/officialmonomusic/where-have-you-been-mono-jeans",
+      "preview_checked": true
     },
     {
       "id": "edithumpsminutesmyrichie_1798882591",
@@ -102,7 +177,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/richardchurch/4-minutes-x-my-humps-richie"
+      "preview_url": "https://soundcloud.com/richardchurch/4-minutes-x-my-humps-richie",
+      "preview_checked": true
     },
     {
       "id": "editemshockkostaytotonep_1798882591",
@@ -119,7 +195,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/dj-shockko/vidrado-em-voce-to-stay"
+      "preview_url": "https://soundcloud.com/dj-shockko/vidrado-em-voce-to-stay",
+      "preview_checked": true
     },
     {
       "id": "afroeditgqommaloneyrichi_1798882591",
@@ -136,7 +213,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/stillmaloney/vogue-afro-gqom-rmx-richie"
+      "preview_url": "https://soundcloud.com/stillmaloney/vogue-afro-gqom-rmx-richie",
+      "preview_checked": true
     },
     {
       "id": "becopyrightdueeditfilter_1798882591",
@@ -153,7 +231,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/rennomusic/imma-be-renno-edit-filtered"
+      "preview_url": "https://soundcloud.com/rennomusic/imma-be-renno-edit-filtered",
+      "preview_checked": true
     },
     {
       "id": "baydoubledrakeeditenergy_1798882591",
@@ -170,7 +249,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/doublea408/drake-energy-double-a-from-the"
+      "preview_url": "https://soundcloud.com/doublea408/drake-energy-double-a-from-the",
+      "preview_checked": true
     },
     {
       "id": "editmorealsatyasecondhan_1798882591",
@@ -187,7 +267,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/arisatya-id/secondhand-satya-w-moreal-edit"
+      "preview_url": "https://soundcloud.com/arisatya-id/secondhand-satya-w-moreal-edit",
+      "preview_checked": true
     },
     {
       "id": "cheffliplikelynypeekaboo_1798882591",
@@ -204,7 +285,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/yeschef444/like-that-lyny-x-peekaboo-1"
+      "preview_url": "https://soundcloud.com/yeschef444/like-that-lyny-x-peekaboo-1",
+      "preview_checked": true
     },
     {
       "id": "atcglmfaomiamiremix_1798882591",
@@ -221,7 +303,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/atcg_music/atcg-miami-b-tch-demo"
+      "preview_url": "https://soundcloud.com/atcg_music/atcg-miami-b-tch-demo",
+      "preview_checked": true
     },
     {
       "id": "bycarolagetjakemarcophys_1798882591",
@@ -238,7 +321,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/finley-davies-661415373/jake-spaul-get-physical-ntmstr"
+      "preview_url": "https://soundcloud.com/finley-davies-661415373/jake-spaul-get-physical-ntmstr",
+      "preview_checked": true
     },
     {
       "id": "bottledubgenie_1798882591",
@@ -255,7 +339,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/robusttofficial2/genie-in-a-bottle-dub"
+      "preview_url": "https://soundcloud.com/robusttofficial2/genie-in-a-bottle-dub",
+      "preview_checked": true
     },
     {
       "id": "alljefnicepartytime_1798882591",
@@ -272,7 +357,8 @@
       "found_at": "Jan 02, 05:36 PM PHT",
       "found_iso": "2027-01-02T17:36:31.740750+08:00",
       "preview_type": "soundcloud",
-      "preview_url": "https://soundcloud.com/jef_nice/patt"
+      "preview_url": "https://soundcloud.com/jef_nice/patt",
+      "preview_checked": true
     },
     {
       "id": "brnseptemberzizi_1798882591",
@@ -1063,7 +1149,8 @@
       "found_iso": "2026-12-29T22:48:41.002091+08:00",
       "preview_type": "soundcloud",
       "preview_url": "https://soundcloud.com/jennisoepeno/dalimoonjennieedit",
-      "preview_checked": true
+      "preview_checked": true,
+      "is_top100": true
     },
     {
       "id": "awarecitykewonixremixsel_1798555721",
